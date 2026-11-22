@@ -502,18 +502,18 @@ Description: Clearlooks and Clearlooks-Phenix themes for LCOS
 
 Package: lcos-updates
 Architecture: amd64
-Version: 1.0.1-1
+Version: 1.0.2-1
 Priority: optional
 Section: admin
 Maintainer: LCOS <lcos@lunduke.com>
-Installed-Size: 988
-Depends: libatkmm-1.6-1v5 (>= 2.28.4), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.30.0), libglibmm-2.4-1t64 (>= 2.66.8), libgtk-3-0t64 (>= 3.0.0), libgtkmm-3.0-1t64 (>= 3.24.10), libpangomm-1.4-1v5 (>= 2.46.4), libsigc++-2.0-0v5 (>= 2.2.0), libstdc++6 (>= 12), polkitd, pkexec, apt, desktop-file-utils
-Filename: pool/main/l/lcos-updates/lcos-updates_1.0.1-1_amd64.deb
-Size: 347556
-MD5sum: 58e4797cbfa926dfd98cd96ea33f5d18
-SHA1: 251d7ef3a32203ce9e77f6d5c6616df65feab16d
-SHA256: baaf2881c6269360defb3bff724daeced6bd58671f23b9423c9d437c782f41d6
-SHA512: 5dcac6f4a227df5ae7aaa20fa290d74c7c78f243c9bcab2f55fac523eadf51239465f0341087de572724873644dac89adb7e861beb3cf38137eaadf8ace85161
+Installed-Size: 1100
+Depends: libatkmm-1.6-1v5 (>= 2.28.4), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.30.0), libglibmm-2.4-1t64 (>= 2.66.7), libgtk-3-0t64 (>= 3.0.0), libgtkmm-3.0-1t64 (>= 3.24.9), libpangomm-1.4-1v5 (>= 2.46.4), libsigc++-2.0-0v5 (>= 2.2.0), libstdc++6 (>= 11), polkitd, pkexec, apt, desktop-file-utils
+Filename: pool/main/l/lcos-updates/lcos-updates_1.0.2-1_amd64.deb
+Size: 378042
+MD5sum: d93e3e5c739ccca86920437017c86a59
+SHA1: c7f2f6f5d0237f6b031f023094fc9648288aff26
+SHA256: cbf04845963a9d20a82f01c0f8d8be66e42648afc72102f3429e5c41ad41a950
+SHA512: d27f203ee064cb8f1d0e55a377e1569b2996177a5dad3207967ae964013a1cdcef3863e4f6c6ec943771b97652f219cae5dd2e867920d52e64732a003c5ad3ad
 Homepage: https://lunduke.com
 Description: Check for updates from Devuan and LCOS
  A small GTK3 tool that checks for and installs apt upgrades
