@@ -1,0 +1,818 @@
+Package: firmware-amd-graphics
+Architecture: all
+Version: 20260916-1~bpo13+1
+Multi-Arch: foreign
+Priority: optional
+Section: non-free-firmware/kernel
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 99355
+Filename: pool-beta/main/f/firmware-nonfree/firmware-amd-graphics_20260916-1~bpo13+1_all.deb
+Size: 16900480
+MD5sum: dda7e71890599ef308cd2f6aca8907d5
+SHA1: b024ade07b0e52d34fd90ba68dde27110dc6b432
+SHA256: 82d5a5c35305962afec49867759df464f5745ba08931a2e1306f6ea23295bdd2
+SHA512: a8515e096d382abbb0bdc82a54c4a9ad51fcd87a88aa3b97e63e6fd27ecbc1d56d369f2b0137ca64204f991117d85cd96d33d85e9a6658e86ad37412ab763a0f
+Homepage: https://gitlab.com/kernel-firmware/linux-firmware
+Description: Binary firmware for AMD/ATI graphics and NPU chips
+ This package contains the binary firmware for AMD/ATI graphics and NPU
+ chips supported by the radeon, amdgpu, amdxdna and r128 drivers.
+
+Package: firmware-linux-nonfree
+Architecture: all
+Version: 20260916-1~bpo13+1
+Priority: optional
+Section: non-free-firmware/metapackages
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 486
+Depends: firmware-misc-nonfree (= 20260916-1~bpo13+1), firmware-amd-graphics (= 20260916-1~bpo13+1)
+Recommends: intel-microcode, amd64-microcode
+Filename: pool-beta/main/f/firmware-nonfree/firmware-linux-nonfree_20260916-1~bpo13+1_all.deb
+Size: 87772
+MD5sum: 8838187c7110f30a715521a6554fd48f
+SHA1: 0c4a3636f37ae79267ac8fd00bc2863b83cf419e
+SHA256: b5c6efd6a3e53829688b6295e06674c31bb9893a62fd6f8e4b573d17f7e90d94
+SHA512: ec31af0cf883e30a4847b7f3bb6603724a00035af5b092ec613fd630fc2284183b83e45dc107b9ab323fb9f59fbda34ad092454be3f42ea39a57e3b6f1ad165e
+Description: Binary firmware for various drivers in the Linux kernel (metapackage)
+ This package depends on non-free firmware which may be used with drivers
+ in the Linux kernel.
+
+Package: firmware-linux
+Architecture: all
+Version: 20260916-1~bpo13+1
+Priority: optional
+Section: non-free-firmware/metapackages
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 486
+Depends: firmware-linux-free, firmware-linux-nonfree (= 20260916-1~bpo13+1)
+Recommends: intel-microcode, amd64-microcode
+Filename: pool-beta/main/f/firmware-nonfree/firmware-linux_20260916-1~bpo13+1_all.deb
+Size: 87792
+MD5sum: 5e6a53f2929f040fa0aee2cc4ff946d4
+SHA1: 3554c8b54d143026fcea56dcfafaab89300e722e
+SHA256: 09ad7268891aceb5f8fce7a035d4ca81c76dd5433cbe0bccb89def298bb99993
+SHA512: ef76d066158f3c4572833cb97e6645570229740a38cda0cf4be63a24be04cb7f229f121e87de45dfe74c60bb5cdb48c2f7407bcc8f4d295ac7bba0ecb36943c4
+Description: Binary firmware for various drivers in the Linux kernel (metapackage)
+ This package depends on both free and non-free firmware which may be used
+ with drivers in the Linux kernel.
+
+Package: firmware-misc-nonfree
+Architecture: all
+Version: 20260916-1~bpo13+1
+Multi-Arch: foreign
+Priority: optional
+Section: non-free-firmware/kernel
+Source: firmware-nonfree
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 20378
+Suggests: firmware-nvidia-graphics, firmware-intel-graphics, firmware-intel-misc, firmware-mediatek
+Conflicts: firmware-ti-connectivity (<< 20230625-3~)
+Filename: pool-beta/main/f/firmware-nonfree/firmware-misc-nonfree_20260916-1~bpo13+1_all.deb
+Size: 5815628
+MD5sum: ee6f281045e36d78d0d44197178c8b81
+SHA1: 7cfa6903b65ea61e53cd4d09896dbedaf09a944e
+SHA256: 54738a9def72fbd381ded4bf6d91c77cb8f25d037debd4675cc75a569c21a8e6
+SHA512: f189a1dc849e53cab227994abf18e2e86bbd194699f4e5460fe1b38269a917d4fce65ba04ae4c6d76484b9c83f40e4ab1e2854c22329dbc62afaa6a099d6f7c9
+Homepage: https://gitlab.com/kernel-firmware/linux-firmware
+Description: Binary firmware for various drivers in the Linux kernel
+ This package contains the binary firmware for various drivers in the Linux
+ kernel.  This is a collection of firmware blobs which are not individually
+ large enough to warrant a standalone package.
+
+Package: firmware-sof-signed
+Architecture: all
+Version: 2026.09.1-1
+Priority: optional
+Section: non-free-firmware/kernel
+Source: firmware-sof
+Maintainer: Mark Pearson <mpearson-lenovo@squebb.ca>
+Installed-Size: 56849
+Pre-Depends: dpkg (>= 1.17.14)
+Filename: pool-beta/main/f/firmware-sof/firmware-sof-signed_2026.09.1-1_all.deb
+Size: 3242312
+MD5sum: 39eee7367570fe53397d77e3f82fa812
+SHA1: c9118a46e0a8d8bc106f293886bc6027941fd10b
+SHA256: d58a00a54522982318dd515fd8b864c0001c8ee01d0a9c6ffe519b7975d135ec
+SHA512: 981426bc29c5e9bf9387e6e91aadfc3ee0738d4c71b30481176e3ca8c118e778912100c11faa3e174eea2fc240db7ca177a4323d6b84107876c53cd7511397c1
+Homepage: https://github.com/thesofproject/sof-bin
+Description: Intel SOF firmware - signed
+ Provides the Intel SOF audio firmware and topology needed for audio
+ functionality on some Intel system.
+ .
+ This package contains the pre-built and signed binaries.
+
+Package: lcos-appimage-thumbnailer
+Architecture: all
+Version: 0.9.4-1
+Priority: optional
+Section: utils
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 44
+Depends: python3, python3-gi, python3-pyelftools, gir1.2-gdkpixbuf-2.0, squashfs-tools, tumbler
+Filename: pool-beta/main/l/lcos-appimage-thumbnailer/lcos-appimage-thumbnailer_0.9.4-1_all.deb
+Size: 3440
+MD5sum: 4420adc1aded533ddc7e2144ebe3fc50
+SHA1: c17544c3a0a3bc73e6f3937172e68e73838b5e85
+SHA256: 61fefa8a1a5818524fcbf4ddbc5bae834ca689d3461e21bb464d05c760d30072
+SHA512: 8ede8d8314e16fbae844bd258383f91c5940eb6f817ae53d9b1413a3cd56e8606667c76b948e20a8d1f34f12a4feda238cdd19128a75272f571b072636e03306
+Homepage: https://lunduke.com
+Description: AppImage icon thumbnails for Thunar and XFCE desktop
+ Freedesktop thumbnailer that extracts .DirIcon from Type-2 (SquashFS)
+ AppImages for tumbler. Shows per-AppImage icons in Thunar and on the
+ XFCE desktop. Does not add AppImages to application menus.
+
+Package: lcos-archive-keyring
+Architecture: all
+Version: 1.1.0-1
+Priority: optional
+Section: misc
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 68
+Filename: pool-beta/main/l/lcos-archive-keyring/lcos-archive-keyring_1.1.0-1_all.deb
+Size: 8260
+MD5sum: 4d10c56112394a44430fcae1a13d705b
+SHA1: db15c869d6ed11b42da8062b0e4508606736b984
+SHA256: ecbb74c2856df298110f4670a22fbc6150f5b6311e8007f3e6b6f51c998b2453
+SHA512: 28bc0a0e56848b2940bb72315c386f96c978f45fb0f40328f28687de674da3e452c633f02c7329bb3dac82c86956b89192fbe03257aa209282a6074f65e619b2
+Homepage: https://lunduke.com
+Description: LCOS archive signing keyring and overlay apt source (1.1 Beta)
+ Public keyring for the LCOS overlay at https://lcos.lunduke.com/apt
+ plus /etc/apt/sources.list.d/lcos-overlay.list (signed-by this key).
+ .
+ Fingerprint: 5A01 D4BD CDD1 E153 1D45  6A75 60D6 E7F6 CBD6 D572
+ UID: LCOS Archive Signing Key <lcos@lunduke.com>
+ .
+ lcos-overlay.list is not a conffile (same lesson as os-release): point
+ releases must refresh the distro overlay source without dpkg prompts.
+ Local edits may be overwritten on upgrade; add extras in another .list.
+ .
+ Unsigned package; editor signs the archive later. Do not replace this key.
+ .
+ 1.1.0-1 (LCOS 1.1 Beta channel): lcos-overlay.list points at the
+ lcos-beta suite instead of excalibur, and
+ /etc/apt/preferences.d/lcos-beta.pref pins o=LCOS,n=lcos-beta at 700
+ (lcos.pref gives n=excalibur 700). Neither is a conffile, so the final
+ 1.1.0 keyring overwrites the list back to excalibur and dpkg removes
+ the pin. This version is published only in lcos-beta, never in
+ excalibur, so LCOS 1.0.x systems never receive it. Key unchanged.
+
+Package: lcos-base
+Architecture: all
+Version: 1.1.0-5
+Priority: optional
+Section: admin
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 240
+Depends: lcos-archive-keyring (>= 0.7), lcos-branding (>= 0.9-1), eject, cifs-utils, keyutils, gvfs-backends, dialog, xfce4-screensaver, xarchiver, thunar-archive-plugin, exfatprogs, xdg-desktop-portal-gtk, fonts-noto-color-emoji, firmware-iwlwifi, firmware-intel-sound, firmware-intel-graphics, fwupd, thermald, iio-sensor-proxy, switcheroo-control, ipp-usb, sane-airscan, intel-media-va-driver, zstd, console-setup, at-spi2-core, 7zip, x11-utils, libnss-mdns, system-config-printer, cups-pk-helper, fdisk, ntfs-3g, libmtp-runtime, gdebi, usbutils, less, libegl1
+Replaces: base-files
+Filename: pool-beta/main/l/lcos-base/lcos-base_1.1.0-5_all.deb
+Size: 29972
+MD5sum: 27728018851885e07f323f38f597d35e
+SHA1: fe21a24593f0c98da0a20049358611d54c0cd58c
+SHA256: 48aa066e7ef9b05bcfdb3a8ffecdb3b086d497c1ba17bfcb2410fde6e5a9801a
+SHA512: 814c89ef6cf91caebac5ebe4c83d50ce6ace44729a34e7641e01d72d6579e9b48469fe0b32383218a61c29b808d9104a49e15f24473c191033eed7c5b250b5d8
+Homepage: https://lunduke.com
+Description: LCOS identity, GRUB drop-in, X/boot-order system config
+ os-release / issue (LCOS 1.1 track, excalibur), lcos-write-os-release,
+ and /etc/default/grub.d/lcos.cfg (BACKGROUND lcos-splash-1024x768.png,
+ GFXMODE=1024x768, GFXPAYLOAD keep, CMDLINE_LINUX_DEFAULT quiet splash
+ loglevel=2 $lcos_quirks) and /etc/grub.d/05_lcos_quirks.
+ .
+ AMD GPUs (0.9.2-2, #115/#118): no Xorg driver override. Xorg
+ autoselects the AMD driver as in 0.8. The 0.9/0.9.1 modesetting snippets,
+ /etc/init.d/lcos-amdgpu-ddx and /usr/lib/lcos/lcos-amdgpu-ddx are removed
+ on upgrade.
+ .
+ insserv overrides so LightDM starts after elogind/seatd
+ and /etc/init.d/plymouth no longer quits Plymouth at boot (LightDM is the
+ single Plymouth quitter; the shutdown splash is kept).
+ .
+ Depends on the overlay keyring and branding artwork.
+ 0.9.1: recommends eject (#104) and cifs-utils + keyutils (#111). From
+ 0.9.1-3 they are Recommends, not Depends, so the Updates tool's plain
+ apt-get upgrade moves 0.8 systems without holding lcos-base back.
+ 0.9.2-4: eject, cifs-utils, keyutils and gvfs-backends (Thunar SMB
+ browsing) are Depends again; 0.9.2-5 adds dialog (debconf frontend,
+ #125). Updates 0.9.2-2+ installs kept-back
+ upgrades that only add packages, so upgraders receive them.
+ 0.9.3-1: ships /etc/apt/preferences.d/lcos-amd-backports.pref (not a
+ conffile) with i386 Mesa pinned to excalibur-backports too (#129).
+ 0.9.3-2: Depends xfce4-screensaver (screen lock on lid close/suspend,
+ #109), xarchiver + thunar-archive-plugin (archive manager, #132) and
+ exfatprogs (exFAT tools, #131) so upgraders get the 0.9.3 ISO additions.
+ 0.9.3-3: Depends xdg-desktop-portal-gtk (pulls xdg-desktop-portal) so
+ Chromium/Brave file pickers work (#135).
+ 0.9.4-2: the apt pin also takes firmware-realtek from excalibur-backports
+ (newest rtw89 firmware for LLK lcos22 Realtek USB Wi-Fi, #138).
+ 0.9.4-3: ships /usr/lib/sysctl.d/99-lcos-userns.conf
+ (user.max_user_namespaces=15000) so Steam, Flatpak and bubblewrap work;
+ it overrides the =0 line older ISOs left in /etc/sysctl.d.
+ 0.9.4-4: Depends fonts-noto-color-emoji (colour emoji, #142) so
+ upgraders get the 0.9.4 ISO addition.
+ 0.9.4-5: Ubuntu 26.10 hardware gap — Depends firmware-iwlwifi,
+ firmware-intel-sound, firmware-intel-graphics (backports 20260810),
+ fwupd, thermald, iio-sensor-proxy, switcheroo-control, ipp-usb,
+ sane-airscan, intel-media-va-driver. Ships sysvinit wrappers for
+ thermald, iio-sensor-proxy, switcheroo-control and ipp-usb (Debian
+ packages are systemd-only). firmware-sof-signed stays at 2025.01-1
+ (no newer build in excalibur-backports). Apt pin updated for the
+ three firmware packages.
+ 0.9.4-6: Depends zstd and console-setup (kernel#15: initramfs "No zstd"
+ and "setupcon is missing" warnings on kernel upgrades), at-spi2-core
+ (accessibility bus, #117) and 7zip (#116) so upgraders get the 0.9.4
+ ISO additions.
+ 0.9.4-7: ships /etc/X11/Xsession.d/20lcos-atspi-reset, which drops a
+ stale AT_SPI_BUS root-window property left by the LightDM greeter's
+ at-spi bus (lightdm uid) so session apps reach the user's own
+ accessibility bus after a greeter login; Depends x11-utils (xprop).
+ 0.9.5-1: dpkg file trigger (/boot, /lib/modules, /lib/firmware and
+ /usr variants) runs /usr/lib/lcos/lcos-reboot-required, which writes
+ /var/run/reboot-required and appends to /var/run/reboot-required.pkgs
+ after linux-image-*, firmware-*, intel-microcode or amd64-microcode is
+ installed or upgraded (same-version kernels included), so Updates offers
+ a restart (review r15 U-1).
+ 0.9.5-2: /lib/lsb/init-functions.d/05-lcos-home unsets the kernel's
+ HOME=/ for sysvinit boot services, so lightdm and NetworkManager no
+ longer create /.cache at boot (#112); postinst removes an empty /.cache
+ and any Mesa shader cache left there.
+ 0.9.5-3: same content as 0.9.5-2, rebuilt on the 0.9.5 track reset
+ to the 0.9.4 release (0.9.5-1 and 0.9.5-2 were tagged before the
+ reset).
+ 0.9.5-4: printing. Depends libnss-mdns (resolve <printer>.local),
+ system-config-printer (Print Settings) and cups-pk-helper, so upgraders
+ get the 0.9.5 ISO additions (Updates installs with Recommends off). On
+ upgrade from below 0.9.5-4, postinst adds existing sudo-group users
+ (UID 1000-59999) to lpadmin once; installers before 0.9.5 left them out,
+ so adding a printer failed with CUPS 'forbidden'. Postinst diverts
+ /etc/xdg/autostart/print-applet.desktop (system-config-printer) to the
+ name print-applet.desktop.distrib and installs a Hidden=true copy from
+ /usr/share/lcos-base, so the print-queue tray icon is off by default and
+ can be turned on in Session and Startup.
+ 0.9.5-5: Depends fdisk (the installer's autoremove purged it on every
+ install since 0.9.2, so upgraders get it back) and ships the conffile
+ /etc/apt/apt.conf.d/02lcos-neverautoremove: APT::NeverAutoRemove for
+ fdisk and the core Xfce desktop (xfce4-panel, xfwm4, xfce4-session,
+ xfdesktop4, xfce4-settings, xfconf, thunar, network-manager-applet,
+ nm-connection-editor), so removing the xfce4 metapackage no longer makes
+ autoremove offer the desktop.
+ 0.9.5-6: GRUB drop-in sets GRUB_DISABLE_OS_PROBER=false, so update-grub
+ lists Windows and other installed systems (GRUB 2.12 skips os-prober by
+ default). Depends ntfs-3g (ntfsresize, ntfsfix; only a udisks2 Recommends
+ before). On upgrade from below 0.9.5-6, postinst removes the bake-only
+ /etc/apt/apt.conf.d/00lcos-noninteractive (APT::Get::Assume-Yes) when it
+ is unchanged from what the images shipped, so terminal apt asks before
+ installing or removing again; an edited copy is kept.
+ 0.9.6-1: Recommends libmtp-runtime (mtp-probe, called by the
+ libmtp-common udev rule; only a libmtp9t64 Recommends, so images built
+ with --apt-recommends false logged "mtp-probe" errors and missed MTP
+ devices not in libmtp's list). Editor 2026-10-22. Identity stays 0.9.5.
+ 0.9.6-2: identity 0.9.6 (os-release, /usr/lib/os-release, issue,
+ issue.net, lcos-write-os-release). libmtp-runtime moves from Recommends
+ to Depends so upgraders get it (Updates installs with Recommends off).
+ Editor 2026-10-22.
+ 0.9.6-3: Depends gdebi (graphical .deb installer; lcos-desktop-config
+ 0.9.6-1 makes it the default for .deb files) so upgraders get the 0.9.6
+ ISO addition (Updates installs with Recommends off). Editor 2026-10-23.
+ 0.9.7-1: version bump for LCOS 0.9.7; identity 0.9.7 (os-release,
+ /usr/lib/os-release, issue, issue.net, lcos-write-os-release). Depends
+ unchanged from 0.9.6-3. Editor 2026-10-24.
+ 1.0.0-1: version bump for LCOS 1.0.0; identity 1.0.0 (os-release,
+ /usr/lib/os-release, issue, issue.net, lcos-write-os-release). Depends
+ unchanged from 0.9.7-1. Editor 2026-10-27.
+ 1.0.0-2: Depends usbutils (lsusb, #176) so upgraders get the 1.0.0
+ ISO addition (Updates installs with Recommends off). Identity stays
+ 1.0.0. Editor 2026-10-27.
+ 1.0.1-1: version bump for LCOS 1.0.1; identity 1.0.1. Ships
+ /etc/grub.d/05_lcos_quirks, which sets the GRUB variable lcos_quirks
+ from SMBIOS at boot; lcos.cfg appends $lcos_quirks to
+ GRUB_CMDLINE_LINUX_DEFAULT. Only entry: Dell XPS 13 DX13260 (SKU 0E53)
+ gets xe.enable_panel_replay=0 (eDP Panel Replay judder); other machines
+ get nothing. Postinst runs update-grub once on upgrade from below
+ 1.0.1-1. The apt pin also takes firmware-cirrus and firmware-intel-misc
+ from excalibur-backports. Depends unchanged from 1.0.0-2. Editor
+ 2026-11-02.
+ 1.0.1-2: Dell XPS 13 DX13260 (SKU 0E53) only: the GRUB quirk adds
+ mem_sleep_default=s2idle, and the elogind hook
+ /usr/libexec/system-sleep/lcos-sleep writes s2idle back to
+ /sys/power/mem_sleep before each suspend (elogind writes "deep" first),
+ so suspend avoids S3 deep sleep on that model. The same hook keeps a
+ small synced sleep log, /var/log/lcos/sleep.log (about 512 KB plus one
+ old copy), with kernel PM messages, so a hang on suspend or resume
+ leaves evidence. No daemon. Other machines unaffected unless
+ /etc/lcos/sleep-log exists (log only). Postinst runs update-grub once on
+ upgrade from below 1.0.1-2. Editor 2026-11-03.
+ 1.0.1-3: /etc/elogind/sleep.conf.d/50-lcos-mem-sleep.conf sets
+ SuspendMode= empty (#195). elogind 255's compiled SuspendMode is
+ "deep s2idle" and it writes "deep" to /sys/power/mem_sleep before
+ every suspend, which overrides the kernel default (s2idle on
+ modern-standby laptops such as the HP Elite Dragonfly G2; the same
+ mechanism as the XPS 13 SKU 0E53 case). An empty assignment clears
+ that mode list instead of falling back to the compiled default, so
+ elogind leaves mem_sleep alone and each machine keeps the mode its
+ firmware advertises. SuspendState is not set to freeze. The SKU 0E53
+ GRUB quirk and lcos-sleep hook are unchanged extra safety. Editor
+ 2026-11-07.
+ 1.0.1-4: postinst configure always runs
+ /usr/lib/lcos/lcos-reboot-required (after the first-install --init).
+ dpkg drops a pending /boot file trigger when lcos-base is unpacked in
+ the same apt run, so the triggered branch never runs on a 1.0 to 1.0.1
+ upgrade and Updates never saw /var/run/reboot-required. The triggered
+ branch is unchanged for a later kernel install. Editor 2026-11-08.
+ Postinst re-applies identity on configure so apt upgrades overwrite
+ stale 0.4 conffile text kept by noninteractive Updates.
+ 1.0.1-5: Depends less (the pager). debootstrap --variant=minbase with
+ --apt-recommends false never installed it: less is Priority important,
+ and man-db only Suggests it, so it was missing from the ISO.
+ sensible-utils already points man at less once the package is present.
+ Updates installs with Recommends off, so this is a Depends. Also listed
+ in base.list.chroot. Editor 2026-11-10.
+ 1.1.0-1: version bump for LCOS 1.1.0; identity 1.1.0 (os-release,
+ /usr/lib/os-release, issue, issue.net, lcos-write-os-release). No
+ functional changes. Depends unchanged from 1.0.1-5. Editor 2026-11-12.
+ 1.1.0-2: ships /usr/lib/sysctl.d/60-lcos-dirty-writeback.conf
+ (vm.dirty_background_bytes=16777216, vm.dirty_bytes=67108864) so a
+ large copy to a USB drive cannot sit entirely in the page cache
+ (LCOS #201). The *_bytes form does not scale with RAM; writing it
+ zeroes the matching *_ratio. procps is already on the ISO (Depends of
+ lightdm, eudev, cups, ucf, gnumeric) and its sysvinit script runs
+ sysctl --system at boot, which loads /usr/lib/sysctl.d. Postinst
+ applies the file on upgrade outside a chroot.
+ Also ships /usr/share/X11/xorg.conf.d/05-lcos-singledriver.conf
+ (#202) so the XLibre server stops after the first driver that found
+ a primary screen. That option is implemented by xserver-xlibre-core
+ 2:25.1.11-1+lcos2 and does nothing in an older server. A later
+ ServerFlags section can set SingleDriver off. Depends libegl1.
+ Glamor dlopens libEGL through libepoxy. Qt5, Qt6 and VLC are the only
+ packages that pulled libegl1 onto the ISO, and they mark it auto, so
+ removing them and running autoremove deleted it and broke glamor.
+ xserver-xlibre-core 2:25.1.11-1+lcos2 does not depend on libegl1.
+ Updates installs with Recommends off, so this is a Depends. Also
+ listed in base.list.chroot. Version stays 1.1.0-2 (1.1.0 has not
+ been published). Editor 2026-11-19.
+ 1.1.0-3: the apt pin also takes firmware-mediatek from
+ excalibur-backports (20260916-1~bpo13+1): MT7927 and MT7902 Wi-Fi
+ firmware for LLK 7.3.6 mt7925e/mt7921e and newer MT7925 firmware.
+ Matches config/archives/lcos-amd-backports.pref. Editor 2026-11-27.
+ 1.1.0-4: rebuilt from 1.1.0-3. The firmware-mediatek pin, dirty
+ writeback sysctl, and Depends (including libegl1) are unchanged.
+ The SingleDriver snippet comment names xserver-xlibre-core
+ 2:25.1.11-1+lcos3 (XLibre PR #1749; the same binaries as 1.0.2's
+ +lcos2). ServerFlags Option "SingleDriver" "on" is unchanged.
+ Editor 2026-11-30.
+ 1.1.0-5: identity LCOS 1.1 Beta 1 (PRETTY_NAME "LCOS 1.1 Beta 1",
+ VERSION "1.1 Beta 1 (excalibur)", VERSION_ID 1.1.0-beta1; issue and
+ issue.net). The identity files are generated from lcos-live
+ packaging/lcos-release.conf by packaging/lcos-identity.sh. Depends,
+ pins and scripts unchanged from 1.1.0-4. Not for the excalibur
+ suite: Beta builds are published only to lcos-beta. Editor 2026-12-02.
+
+Package: lcos-bootmenu
+Architecture: all
+Version: 1.1.0-1
+Priority: optional
+Section: admin
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 916
+Depends: grub-common, grub-efi-amd64-bin, refind (>= 0.14.2)
+Recommends: efibootmgr, grub-efi-ia32-bin
+Filename: pool-beta/main/l/lcos-bootmenu/lcos-bootmenu_1.1.0-1_all.deb
+Size: 279116
+MD5sum: 006ee05b53be1f46c63b03c2050f03d7
+SHA1: 9ef47bd42be11c55e4fb46044900bea1e80a3e7a
+SHA256: c3da8c92ec215304889f0f8d4a8e4b46b74ac75882682d1601eb6b22d35756d3
+SHA512: 0514cec75ae75d2b7f13a2ebfe81d556f4a1772f952398bc5a57fa18e3c0645986c78639d5dffd0f2261150362a0a6c1e59860bde6b102d197bc02f84229f9e4
+Homepage: https://lunduke.com
+Description: LCOS 1.1 boot menu (rEFInd picker, GRUB theme)
+ Mac-style boot menu for LCOS 1.1. On a new UEFI install, Calamares runs
+ lcos-bootmenu after GRUB and rEFInd becomes the picker: big OS icons,
+ mouse, a 5 second timeout, and the last choice remembered on the EFI
+ system partition. The LCOS tile chainloads the install's GRUB, which
+ stays hidden (timeout 0) and still does cryptodisk, $lcos_quirks and
+ kernel updates. "Boot options" on that tile (or holding Shift) opens
+ GRUB's menu, including older kernels.
+ .
+ BIOS installs and the live ISO use the same navy GRUB theme (DejaVu,
+ logo, OS icons). The package does not install rEFInd from its
+ maintainer scripts, so an upgrade from 1.0.x does not change the boot
+ partition until lcos-bootmenu install is run.
+ .
+ Secure Boot is not supported. The Lunduke kernel is unsigned, and this
+ package does not install shim or a Machine Owner Key.
+
+Package: lcos-branding
+Architecture: all
+Version: 1.1.0-1
+Priority: optional
+Section: x11
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 13464
+Provides: lcos-branding
+Depends: plymouth-label
+Conflicts: lcos-branding (<< 0.7)
+Replaces: lcos-branding (<< 0.7)
+Filename: pool-beta/main/l/lcos-branding/lcos-branding_1.1.0-1_all.deb
+Size: 7894356
+MD5sum: c97439fdc3feeae5400c7595b64df7be
+SHA1: 57285e08aadada6a3eadb70b5407294f6870a4db
+SHA256: a3402ca3a52af36e354629fb3d4a0d7a97b50387afb93936b3918452fecdac02
+SHA512: d62caf85e9eee2874b9a559cc61d6addb6b7eb718102ef0a7855b1ac1d604dcec3549215f96eee78f251ea88934d2cedd030fa7cac748bad6e2ab84429f18a1e
+Homepage: https://lunduke.com
+Description: LCOS 1.1.0 artwork (wallpapers, splash, logos, Plymouth)
+ LCOS 1.1.0 artwork: stock wallpaper (jpg), synthwave nebula-grid, 4K wood
+ backdrop, GRUB splash (default / 1024x768 / 4K), logos, and the LCOS
+ Plymouth boot theme (frames + Shutdown-1.png) plus the LightDM
+ greeter/session setup helper (lcos-display-fix: .Xauthority seeding;
+ no longer quits Plymouth, LightDM does). postinst sets Theme=lcos when
+ plymouth is present.
+ Replaces old lcos-branding 1.0-2 / 0.2.0 (bw-720 + lcos32 only).
+ .
+ 0.9.6-1: drops the duplicate lcos-desktop-stock.png (same 1792x1008
+ picture as lcos-desktop-stock.jpg; nothing referenced it) from
+ /usr/share/backgrounds/lcos, /usr/share/xfce4/backdrops and
+ /usr/share/images/desktop-base. lcos-desktop-stock.jpg stays the stock
+ wallpaper. Editor 2026-10-23.
+ 1.0.1-2: the Plymouth script theme draws the passphrase prompt over
+ the splash (#196). Depends plymouth-label (label-pango.so; script
+ themes cannot draw text without it, and update-initramfs warns when
+ it is missing). On upgrade from below 1.0.1-2, postinst runs
+ update-initramfs so an installed encrypted system picks up the theme
+ and the label plugin. Editor 2026-11-07.
+ 1.0.1-3: that upgrade rebuild uses "update-initramfs -u -k all", so
+ every installed kernel gets the label plugin, not only the newest.
+ 1.0.1-2 left initrd.img-7.2.6-lunduke without label-pango.so, and an
+ encrypted 1.0 system that boots 7.2.6 from Advanced options missed the
+ LUKS prompt text. The one-shot runs on upgrade from below 1.0.1-3.
+ Editor 2026-11-08.
+ 1.1.0-1: version bump for LCOS 1.1.0. No functional changes.
+ Editor 2026-11-12.
+
+Package: lcos-desktop-config
+Architecture: all
+Version: 1.1.0-4
+Priority: optional
+Section: x11
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 524
+Depends: lcos-branding (>= 0.7), lcos-theme-clearlooks (>= 0.7), lcos-settings (>= 1.1.0-1), lunduke-terminal, lunduke-video
+Recommends: elementary-xfce-icon-theme, gtk2-engines
+Replaces: libgarcon-common, xfce4-panel, xfce4-helpers, xfce4-settings
+Filename: pool-beta/main/l/lcos-desktop-config/lcos-desktop-config_1.1.0-4_all.deb
+Size: 35304
+MD5sum: eec6ad068bc31205a5b9aa7253509366
+SHA1: 1ed9b0a7667af24154f241abac4a60be8ad23967
+SHA256: 61c16048464bfb15853dc1047fb3d3cfe8252b7832a075cb17810ea65af6890f
+SHA512: 348291e697ee3029c3df0e8a65b004952b5d7e3b62800596e1987205b035b5f2880162972fe6e78d7abdcc2ff78d6998c45b6583c1fed409df07376d9523be14
+Homepage: https://lunduke.com
+Description: LCOS XFCE defaults (xdg, skel, wallpaper, menus)
+ System and skel XFCE look: xfconf XML, panel default.xml, helpers.rc,
+ applications menu, wallpaper first-login seed (no overwrite), Hidden stock
+ helper .desktop overrides, Science directory hide, and Lunduke
+ Terminal as the XFCE terminal helper. Games uses the lunduke-city package's
+ desktop file for Lunduke City; this package only hides stock Micropolis
+ if needed (usr/local/share/applications/micropolis.desktop).
+ .
+ 0.9.5-1: lid close suspends on AC and battery without locking (xfpm
+ lid-action-on-ac/-battery=1; stock was lock screen, #143).
+ .
+ 0.9.5-2: tap-to-click on by default for touchpads
+ (/etc/X11/xorg.conf.d/50-lcos-touchpad.conf: libinput Tapping and
+ TappingDrag on; libinput's default is off).
+ .
+ 0.9.5-3: Brave Origin is the Xfce web browser again: ships
+ /usr/local/share/xfce4/helpers/brave.desktop, the stock brave helper with
+ brave-origin and brave-origin-stable added to X-XFCE-Binaries (the stock
+ one finds no brave binary, so links opened a browser chooser); and
+ /etc/xdg/mimeapps.list defaults x-scheme-handler/http and https to
+ brave-origin.desktop.
+ .
+ 0.9.6-1: /etc/xdg/mimeapps.list defaults Debian packages
+ (application/vnd.debian.binary-package, alias application/x-deb) to
+ gdebi.desktop, so double-clicking a downloaded .deb opens GDebi to
+ install it instead of Xarchiver; Xarchiver keeps every other archive
+ type. GDebi itself comes from lcos-base 0.9.6-3 (Depends gdebi).
+ Editor 2026-10-23.
+ .
+ 0.9.6-2: Thunar's "Open Terminal Here" opens Cool Retro Term in that
+ folder instead of the home folder (#166). The Cool Retro Term
+ TerminalEmulator helper now runs /usr/bin/lcos-cool-retro-term, which
+ starts cool-retro-term with --workdir set to the directory it was
+ launched in (cool-retro-term ignores its starting directory without it).
+ .
+ 0.9.6-3: a custom wallpaper survives reboots. lcos-set-wallpaper (login
+ autostart) treated a monitor with no top-level last-image as new and
+ stamped its workspace0 with the stock wallpaper, centered, on every
+ login; xfdesktop 4.20 keeps the user's choice only under
+ workspaceN/last-image, so the choice was wiped at each reboot. It now
+ exits at once after the first seeded login, skips any monitor whose
+ workspaces hold a non-stock image, and stamps workspace0 only when it
+ has no image yet. The stock default style is now zoomed (image-style 5)
+ instead of centered (1) in /etc/xdg and skel xfce4-desktop.xml and in
+ the script. Editor 2026-10-23.
+ .
+ 1.0.1-2: one workspace by default (no virtual desktops). xfwm4
+ /general/workspace_count is 1 and /general/workspace_names is a single
+ entry ("Workspace 1"), in /etc/xdg and skel, and in the includes.chroot
+ copies. Alt+Insert (add workspace) and Alt+Delete (delete workspace)
+ are unbound: xfce4-keyboard-shortcuts.xml in /etc/xdg/lcos and skel
+ sets /xfwm4/custom/override and a full copy of the libxfce4ui 4.20.1
+ xfwm4 shortcuts, with those two commands empty. Other shortcuts stay
+ the stock ones. Editor 2026-11-09.
+ .
+ 1.1.0-1: version bump for LCOS 1.1.0. No functional changes.
+ Editor 2026-11-12.
+ .
+ 1.1.0-2: Lunduke Terminal replaces Cool Retro Term. helpers.rc
+ TerminalEmulator=lunduke-terminal, the panel launcher is
+ org.lunduke.LundukeTerminal.desktop, and the Cool Retro Term helper
+ and lcos-cool-retro-term wrapper are gone. On upgrade, a home
+ helpers.rc changes only the line TerminalEmulator=cool-retro-term;
+ any other terminal choice is kept. A panel launcher is replaced only
+ when its only Exec is cool-retro-term, and only if every such launcher
+ is still that command. Thunar Open Terminal Here stays
+ exo-open --working-directory %f --launch TerminalEmulator; Lunduke
+ Terminal honors that directory. Depends on lcos-settings and
+ lunduke-terminal, so an upgrade configures the terminal alternative
+ before this package pins it. The Settings
+ menu opens Command Center. Covered XFCE settings dialogs are hidden
+ with NoDisplay files in /usr/local/share/applications. Window Manager
+ opens Command Center on the Window Manager page. Window Manager
+ Tweaks opens the Window Manager Tweaks page. Workspaces and Color
+ Profiles are hidden the same way and are
+ not redirected. Screensaver, Panel Preferences, Settings Editor,
+ pavucontrol, Network Connections, Bluetooth, and Printers stay in
+ the menu. postinst diverts
+ /usr/bin/xfce4-display-settings to the Command Center hot-plug wrapper
+ and removes that diversion on purge.
+ Editor 2026-11-12.
+ .
+ 1.1.0-3: Print Settings, Advanced Network Configuration, Bluetooth
+ Manager, Bluetooth Adapters, Panel, and Volume Control are hidden
+ from every menu. The overrides are the same NoDisplay files in
+ /usr/local/share/applications (they win over the package .desktop
+ and survive package upgrades). The packages stay installed.
+ Trixie pavucontrol 6.1-1 ships org.pulseaudio.pavucontrol.desktop
+ (there is no pavucontrol.desktop). nm-applet, the blueman applet,
+ and the panel right-click Preferences action are unchanged.
+ Editor 2026-11-27.
+ .
+ 1.1.0-4: Lunduke Video replaces VLC as the video player.
+ /etc/xdg/mimeapps.list and skel mimeapps.list default the 14 video
+ types Lunduke Video declares (video/mp4, video/x-matroska, video/webm,
+ video/ogg, video/x-msvideo, video/quicktime, video/x-flv,
+ video/x-ms-wmv, video/mpeg, video/mp2t, video/3gpp, video/3gpp2,
+ video/x-m4v, video/x-ogm+ogg) to org.lunduke.LundukeVideo.desktop.
+ Depends on lunduke-video, so an upgrade installs the player these
+ defaults name. VLC is no longer on the ISO; an upgraded system keeps
+ an installed VLC. Editor 2026-11-28.
+ .
+ Live-only installer bits are not included.
+
+Package: lcos-desktop
+Architecture: all
+Version: 0.9.4-1
+Priority: optional
+Section: metapackages
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 28
+Depends: lcos-base (>= 0.7), lcos-desktop-config (>= 0.7), lcos-theme-clearlooks (>= 0.7), plymouth, libplymouth5, pulseaudio, pulseaudio-utils, pavucontrol, xfce4-pulseaudio-plugin, alsa-utils, xfce4-power-manager, xfce4-power-manager-plugins, upower, lcos-appimage-thumbnailer (>= 0.7), tumbler
+Recommends: xfce4, lightdm, lightdm-gtk-greeter, elementary-xfce-icon-theme, gtk2-engines, lcos-zork, micropolis, lunduke-paint
+Filename: pool-beta/main/l/lcos-desktop/lcos-desktop_0.9.4-1_all.deb
+Size: 2044
+MD5sum: 66109c6a8170da632e6e97141961eb96
+SHA1: 0fdd5893cc04ef095a41522d329dfd0aeb013001
+SHA256: 56fd3cd0710f0dfa26d9ee73c64132dee7ad2e1090af1a1a889d0843aa068ff2
+SHA512: e1042ce3e6de651064e4f5edde9ede3b1bd41c8fa39708c2b48d2a398eeebb2b5b82b5ea1bfda58f95046572f87ad3498e4acbbf910a7141071f5d0e1e29486f
+Homepage: https://lunduke.com
+Description: LCOS XFCE desktop edition metapackage
+ Pulls LCOS identity, XFCE look, and Clearlooks. Depends on
+ Plymouth, PulseAudio/ALSA stack, XFCE power manager, and AppImage
+ thumbnailer/tumbler so upgrades get boot splash and media bits. Recommends
+ the XFCE/LightDM stack plus Zork, Micropolis, and Lunduke Paint. Does not
+ depend on Calamares or live-config installer bits.
+
+Package: lcos-theme-clearlooks
+Architecture: all
+Version: 0.9.4-1
+Priority: optional
+Section: x11
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 1240
+Recommends: gtk2-engines
+Filename: pool-beta/main/l/lcos-theme-clearlooks/lcos-theme-clearlooks_0.9.4-1_all.deb
+Size: 86036
+MD5sum: d7ba210ea5fc894359c88493e393edce
+SHA1: e4d39c20c149bb587cf3eff681f94b71296e0fd4
+SHA256: e45543e702002b56aef3fc82f4431c0cfd417fd279b5a811673fccb12e7838df
+SHA512: 9a2535facb898ba05abc718cc4de41992470969a63e9366fbdd5f98c488da12ef55db8474e7271099d9a3810369ac6c370bfb2367bbc0f3d32b044583e2709b1
+Homepage: https://lunduke.com
+Description: Clearlooks and Clearlooks-Phenix themes for LCOS
+ Vendored Clearlooks (xfwm4) and Clearlooks-Phenix (GTK2/3 + xfwm4)
+ theme trees used by the LCOS XFCE desktop.
+
+Package: lcos-zork
+Architecture: all
+Version: 1.1.0-1
+Priority: optional
+Section: games
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 324
+Depends: frotz, lunduke-terminal
+Filename: pool-beta/main/l/lcos-zork/lcos-zork_1.1.0-1_all.deb
+Size: 156788
+MD5sum: aa5d1ca1ba5ee8dceedec2936b6aa7cd
+SHA1: a23ced9c6135a49bb618709e91b3b7fdd65c7b77
+SHA256: 9efc7aecb3e2c1811715e232a36d32c0926e1cb4c893d08f97e3725c69d0f29e
+SHA512: 3cac0b6d46463b97aed2917629afdcc9fc5d67b6721da5c59256c185725d9e5e9e91f7ebccfa736d01760ab15160cf42bf7b0031dd7ae54781f7e8f790a1fc7c
+Homepage: https://lunduke.com
+Description: Zork I–III for LCOS (frotz + Lunduke Terminal)
+ Story files zork{1,2,3}.z3 plus desktop launchers that open each game
+ in Lunduke Terminal running frotz.
+
+Package: lunduke-linux-kernel
+Architecture: all
+Version: 7.3.6-lcos34
+Priority: optional
+Section: metapackages
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 28
+Depends: linux-image-7.3.6-lunduke (= 7.3.6-lcos34)
+Recommends: linux-headers-7.3.6-lunduke (= 7.3.6-lcos34)
+Filename: pool-beta/main/l/lunduke-linux-kernel/lunduke-linux-kernel_7.3.6-lcos34_all.deb
+Size: 5408
+MD5sum: 1d9fd54eb5f4fb714d09fa997273171e
+SHA1: d1a563ae2d5469cb81ec3ab0239bdde9c849622d
+SHA256: 18a982721cafc08c97221e91922767c4cf8113e9a1a3bb61d1bbe43fe6b3fab0
+SHA512: ad56ce986efacb649bac96ab9efb328fd0035e46475b6ac2688a8733d95688f61e579961973504890faf9ade4ad143247158af085dd27770df2160f44872c7e1
+Homepage: https://lunduke.com
+Description: Lunduke's Linux Kernel for LCOS
+ Lunduke's Linux Kernel — LCOS kernel package (ABI lcos34).
+ .
+ Installs linux-image-7.3.6-lunduke. Headers are recommended for
+ building out-of-tree modules.
+ .
+ lcos34 (LCOS 1.1 development, editor 2026-11-27) moves to upstream
+ Linux 7.3.6, the latest 7.3.y stable release (7.3 is expected to be
+ the next long-term-support kernel). Config is lcos33 carried forward
+ with make olddefconfig: every lcos33 and 1.0.1 option is kept, new
+ 7.3 options take their upstream defaults (almost all off), and the
+ legacy AMD DCE display option (DRM_AMD_DC_DCE) stays on. New 7.3
+ hardware picked by the editor: Realtek RTL8922DE Wi-Fi 7, AW88399
+ speaker amp (Lenovo Legion Pro), SOF audio for AMD ACP 7.B/7.F, AMD
+ SFH tablet mode, Lenovo Yoga Book 9 dock, AMD PMF util, MSI Claw,
+ HyperX QuadCast 2, SteelSeries headsets, LeapIO RAID, NXP IW61x
+ Wi-Fi, and Morse Micro Wi-Fi HaLow USB. The kernel
+ release is now 7.3.6-lunduke, so the package names change to
+ linux-image-7.3.6-lunduke and linux-headers-7.3.6-lunduke, which
+ install beside 7.2.15-lunduke. No source patches. No Forced Rust.
+ .
+ lcos33 (LCOS 1.0.1, 2026-11-06) adds, on lcos32: in-kernel
+ WireGuard; IPv6 policy routing (MULTIPLE_TABLES + SUBTREES);
+ OpenVPN Data Channel Offload; IPv4 IPsec ESP/AH (IPv6 IPsec is
+ already on); FQ and CAKE qdiscs; the Ralink/rt2x00 family
+ including RT73USB (LCOS#194) plus RT2800/RT2500/RT2400 USB and
+ PCI; ATH5K; Atheros L1C/L1E; the VMware balloon; Corsair, Razer,
+ Glorious, and Plantronics HID; VLAN, macvlan, and ipvlan;
+ Samsung Galaxy Book, MSI WMI platform, and TUXEDO/Uniwill laptop
+ support (all carried into lcos34 on 7.3.6). Same
+ 7.2.15-lunduke kernel release.
+ .
+ lcos32 (LCOS 1.0.1, editor 2026-11-04) adds, on lcos31, the ACPI
+ Smart Battery System driver (ACPI_SBS=m: sbs, sbshc) for the 2014
+ MacBook Air battery (LCOS#191). Same 7.2.15-lunduke kernel release.
+ .
+ lcos31 (LCOS 1.0.1, editor 2026-11-03) adds, on lcos30, driver
+ modules: Synaptics RMI4 HID touchpads (HID_RMI, RMI4_I2C, LCOS#182),
+ Intel 10GbE X520 (IXGBE, IXGBEVF, LCOS#183), traffic control for the
+ libvirt default network (HTB, TBF, ingress, fq_codel, SFQ, u32,
+ flower, fw, csum/gact/mirred/police actions, LCOS#184), and Broadcom
+ b44 wired plus Intel 3945/4965 Wi-Fi (B44, IWLEGACY, IWL3945,
+ IWL4965, LCOS#187). Same 7.2.15-lunduke kernel release.
+ .
+ lcos30 (LCOS 1.0.1, editor 2026-11-02) moves to upstream Linux 7.2.15,
+ the final 7.2.y stable release (9 stable releases of fixes over 7.2.6,
+ including the Dell XPS 13 DX13260 speaker-ID fix from 7.2.10). The
+ kernel release is now 7.2.15-lunduke, so the package names change to
+ linux-image-7.2.15-lunduke and linux-headers-7.2.15-lunduke. They
+ install beside 7.2.6-lunduke, which stays installed as a GRUB fallback.
+ Config is lcos28 plus, from the lcos29 config (PR #25), the Ensoniq
+ ES1371 sound driver for VMware guests (CONFIG_SND_ENS1371=m), plus
+ Intel Touch Host Controller touchscreens (INTEL_THC_HID, INTEL_QUICKI2C,
+ INTEL_QUICKSPI =m), haptic touchpads (HID_HAPTIC=y) and compressed RAM
+ swap (ZRAM=m with zstd). No source patches. lcos29 (7.2.6) was never
+ built.
+ .
+ lcos28 adds, on lcos27: the Apple SPI keyboard and trackpad driver
+ (CONFIG_KEYBOARD_APPLESPI=m, applespi, ACPI APP000D) for the 12-inch
+ MacBook (MacBook8,1, 2015) and later SPI MacBook/MacBook Pro models.
+ It keeps the same 7.2.6-lunduke kernel release.
+ .
+ lcos27 adds, on lcos25: ExpressCard/eSATA support (SATA_SIL24=m,
+ SATA_MV=m, HOTPLUG_PCI_ACPI=y, USB_XHCI_PCI_RENESAS=m). It keeps the
+ same 7.2.6-lunduke kernel release. lcos26 was a per-build naming
+ experiment that was backed out and is not a base for lcos27.
+ .
+ lcos25 adds, on lcos24: UDF filesystem (CONFIG_UDF_FS=m, DVD/Blu-ray
+ and packet-written media, LCOS#149), LED flash class
+ (CONFIG_LEDS_CLASS_FLASH=m) and the LED brightness_hw_changed sysfs
+ attribute (CONFIG_LEDS_BRIGHTNESS_HW_CHANGED=y, a bool) needed by the
+ out-of-tree tuxedo-drivers keyboard backlight (kernel#14).
+ .
+ lcos24 adds, on lcos23 (Ubuntu 26.10 hardware gap, editor 2026-10-15):
+ Intel IPU3/IPU6 laptop cameras with VSC and common sensors, Logitech
+ HID++/Unifying, joydev/xpad/Steam Controller HID, Intel PMC/PCH
+ thermal helpers, AMD HSMP and TAC5XX2 SoundWire codec, ACPI ambient
+ light sensor. INPUT_AMD_SFH_TABLETMODE is 7.3-only and was skipped.
+ .
+ lcos23 adds, on lcos22 (LCOS#141): Chromebook touchpad support for
+ the Acer C720 and other 2013-era Chromebooks, chromeos_laptop (creates
+ the I2C touchpad device on stock/legacy firmware) and cyapa (Cypress
+ APA touchpads), both =m.
+ .
+ lcos22 adds, on lcos21 (LCOS#138): Realtek USB Wi-Fi 6/6E/7 rtw89
+ RTL8852CU (TP-Link), RTL8852BU, RTL8851BU, RTL8922AU, and PCIe
+ RTL8814AE (rtw88), all =m.
+ .
+ lcos21 adds, on lcos20: Intel VMD (CONFIG_VMD=m) for NVMe behind
+ Intel Volume Management Device (Dell "RAID On"), and PCIe native
+ hotplug (CONFIG_HOTPLUG_PCI_PCIE=y).
+ .
+ lcos20 adds, on lcos19: exFAT filesystem (CONFIG_EXFAT_FS=m, default
+ iocharset utf8, LCOS#131) for USB sticks, SD cards and Ventoy drives.
+ .
+ lcos19 adds, on lcos18 (LCOS#115/#118 AMD audit vs Ubuntu generic):
+ radeon (pre-GCN Radeons, CIK fallback), vga_switcheroo, DC for SI,
+ amdgpu userptr and HSA/KFD, compressed firmware loading, AMD platform
+ GPIO/I2C (piix4), devfreq. See docs/amdgpu-audit-lcos19.md.
+ .
+ lcos18 adds, on frozen lcos17: dm-crypt with AES-NI/XTS/ESSIV and
+ the AF_ALG skcipher/hash interfaces for LUKS disk encryption
+ (LCOS#123), UHID for Bluetooth LE mice and keyboards (LCOS#120), and
+ Synaptics RMI4 F11/F3A touchpad functions (LCOS#121).
+ .
+ lcos17 added the SMB2/SMB3 network file system client on
+ lcos16: cifs (CONFIG_CIFS=m, CONFIG_CIFS_XATTR=y, LCOS#111), so
+ Windows, Samba, and NAS shares mount with cifs-utils. SMB1 legacy
+ dialects (CIFS_ALLOW_INSECURE_LEGACY), SMB Direct, and the ksmbd
+ server stay off. Rust left off (No Forced Rust). No firmware blob is
+ included. Proprietary NVIDIA is not included.
+ .
+ LCOS 0.8 ISOs shipped 7.2.6-lcos12; that config stays frozen.
+ lcos13 through lcos17 stay frozen. This package is the
+ lcos28 revision of the same linux-image-7.2.6-lunduke name. On earlier
+ LCOS releases that still ship a Distro kernel, installing this
+ metapackage adds a GRUB entry alongside it.
+
+Package: xserver-xlibre-common
+Architecture: all
+Version: 2:25.1.11-1+lcos3
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 96
+Provides: xserver-common (= 2:25.1.11-1+lcos3)
+Depends: xlibre-x11-common, xkb-data, x11-xkb-utils
+Recommends: xfonts-base, xauth
+Conflicts: xserver-common
+Replaces: xserver-xorg-core (<< 2:1.5.2)
+Filename: pool-beta/main/x/xlibre-server/xserver-xlibre-common_25.1.11-1+lcos3_all.deb
+Size: 17032
+MD5sum: 39c6f2481157088488c8ff4dab8d4609
+SHA1: a22bcbe4c27e7b7a1ac42f220d0a4a2e6c9d4e33
+SHA256: 430fc544b28fb06f05baef46c9dd3e420114eca2817dbed57b23ebda44fc01c3
+SHA512: 4ec43875c7a40aedeffa8485d643e28b75bb38426094f8cbb551a023ce143f1b7742e8806fe871b904fdb4fb6379aed24c6b9d590cbc62b9dfea7456d74dc9b5
+Homepage: https://github.com/X11Libre
+Description: common files used by various X servers
+ This package provides files necessary for all XLibre based X servers.
+
+Package: xlibre-x11-common
+Architecture: all
+Version: 1:25.1.11-1+lcos3
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: xlibre
+Maintainer: LCOS <lcos@lunduke.com>
+Installed-Size: 176
+Provides: x11-common (= 1:25.1.11-1+lcos3)
+Depends: lsb-base
+Conflicts: x11-common
+Filename: pool-beta/main/x/xlibre/xlibre-x11-common_25.1.11-1+lcos3_all.deb
+Size: 18428
+MD5sum: 07a31744bdb613b8515ece3d1df32e28
+SHA1: fbd087064351599137f60e389e9f103d4f14a64a
+SHA256: c5d9fb765810145720afaba0989d23654c0c0d59ba5d2717907af655a168067e
+SHA512: cff49d01ed53fec8858388beb23f762c06549c8974957e28481dfea2dc34e5f5693a454d159390c9560fb72662af78848a5b9e512ff7e5a3054160a20be075f3
+Homepage: https://github.com/X11Libre
+Description: X Window System (X.Org) infrastructure
+ x11-common contains the filesystem infrastructure required for further
+ installation of the X Window System in any configuration; it does not
+ provide a full installation of clients, servers, libraries, and utilities
+ required to run the X Window System.
+ .
+ Session scripts reused from the previous XLibre x11-common package; not ABI
+ dependent. Rebuilt for LCOS 0.3.
+
