@@ -160,22 +160,22 @@ Description: LCOS archive signing keyring and overlay apt source (1.1 Beta)
 
 Package: lcos-base
 Architecture: all
-Version: 1.1.0-5
+Version: 1.1.0-7
 Priority: optional
 Section: admin
 Maintainer: LCOS <lcos@lunduke.com>
-Installed-Size: 240
+Installed-Size: 244
 Depends: lcos-archive-keyring (>= 0.7), lcos-branding (>= 0.9-1), eject, cifs-utils, keyutils, gvfs-backends, dialog, xfce4-screensaver, xarchiver, thunar-archive-plugin, exfatprogs, xdg-desktop-portal-gtk, fonts-noto-color-emoji, firmware-iwlwifi, firmware-intel-sound, firmware-intel-graphics, fwupd, thermald, iio-sensor-proxy, switcheroo-control, ipp-usb, sane-airscan, intel-media-va-driver, zstd, console-setup, at-spi2-core, 7zip, x11-utils, libnss-mdns, system-config-printer, cups-pk-helper, fdisk, ntfs-3g, libmtp-runtime, gdebi, usbutils, less, libegl1
 Replaces: base-files
-Filename: pool-beta/main/l/lcos-base/lcos-base_1.1.0-5_all.deb
-Size: 29972
-MD5sum: 27728018851885e07f323f38f597d35e
-SHA1: fe21a24593f0c98da0a20049358611d54c0cd58c
-SHA256: 48aa066e7ef9b05bcfdb3a8ffecdb3b086d497c1ba17bfcb2410fde6e5a9801a
-SHA512: 814c89ef6cf91caebac5ebe4c83d50ce6ace44729a34e7641e01d72d6579e9b48469fe0b32383218a61c29b808d9104a49e15f24473c191033eed7c5b250b5d8
+Filename: pool-beta/main/l/lcos-base/lcos-base_1.1.0-7_all.deb
+Size: 31480
+MD5sum: b1f8455f260d0214c62ed445e99ba7e4
+SHA1: c1eed18c24d5de2b44bb05578bce27aa747154ae
+SHA256: 0494d00341d0dce9c49c393cf572f35eb86ea8b8ea033cd7631d7f1b5e3602db
+SHA512: 964b1df1fa8621e08bf6e248b9c2af50b83e8b02351ee59768bb5325902dbb14ac17c8b43756b6f2575f423302cc8084b328e8cf6013e48f178d48d436ad068c
 Homepage: https://lunduke.com
 Description: LCOS identity, GRUB drop-in, X/boot-order system config
- os-release / issue (LCOS 1.1 track, excalibur), lcos-write-os-release,
+ os-release / issue (LCOS 1.1 track), lcos-write-os-release,
  and /etc/default/grub.d/lcos.cfg (BACKGROUND lcos-splash-1024x768.png,
  GFXMODE=1024x768, GFXPAYLOAD keep, CMDLINE_LINUX_DEFAULT quiet splash
  loglevel=2 $lcos_quirks) and /etc/grub.d/05_lcos_quirks.
@@ -361,45 +361,29 @@ Description: LCOS identity, GRUB drop-in, X/boot-order system config
  2:25.1.11-1+lcos3 (XLibre PR #1749; the same binaries as 1.0.2's
  +lcos2). ServerFlags Option "SingleDriver" "on" is unchanged.
  Editor 2026-11-30.
- 1.1.0-5: identity LCOS 1.1 Beta 1 (PRETTY_NAME "LCOS 1.1 Beta 1",
- VERSION "1.1 Beta 1 (excalibur)", VERSION_ID 1.1.0-beta1; issue and
- issue.net). The identity files are generated from lcos-live
- packaging/lcos-release.conf by packaging/lcos-identity.sh. Depends,
- pins and scripts unchanged from 1.1.0-4. Not for the excalibur
- suite: Beta builds are published only to lcos-beta. Editor 2026-12-02.
-
-Package: lcos-bootmenu
-Architecture: all
-Version: 1.1.0-1
-Priority: optional
-Section: admin
-Maintainer: LCOS <lcos@lunduke.com>
-Installed-Size: 916
-Depends: grub-common, grub-efi-amd64-bin, refind (>= 0.14.2)
-Recommends: efibootmgr, grub-efi-ia32-bin
-Filename: pool-beta/main/l/lcos-bootmenu/lcos-bootmenu_1.1.0-1_all.deb
-Size: 279116
-MD5sum: 006ee05b53be1f46c63b03c2050f03d7
-SHA1: 9ef47bd42be11c55e4fb46044900bea1e80a3e7a
-SHA256: c3da8c92ec215304889f0f8d4a8e4b46b74ac75882682d1601eb6b22d35756d3
-SHA512: 0514cec75ae75d2b7f13a2ebfe81d556f4a1772f952398bc5a57fa18e3c0645986c78639d5dffd0f2261150362a0a6c1e59860bde6b102d197bc02f84229f9e4
-Homepage: https://lunduke.com
-Description: LCOS 1.1 boot menu (rEFInd picker, GRUB theme)
- Mac-style boot menu for LCOS 1.1. On a new UEFI install, Calamares runs
- lcos-bootmenu after GRUB and rEFInd becomes the picker: big OS icons,
- mouse, a 5 second timeout, and the last choice remembered on the EFI
- system partition. The LCOS tile chainloads the install's GRUB, which
- stays hidden (timeout 0) and still does cryptodisk, $lcos_quirks and
- kernel updates. "Boot options" on that tile (or holding Shift) opens
- GRUB's menu, including older kernels.
- .
- BIOS installs and the live ISO use the same navy GRUB theme (DejaVu,
- logo, OS icons). The package does not install rEFInd from its
- maintainer scripts, so an upgrade from 1.0.x does not change the boot
- partition until lcos-bootmenu install is run.
- .
- Secure Boot is not supported. The Lunduke kernel is unsigned, and this
- package does not install shim or a Machine Owner Key.
+ 1.1.0-5: identity LCOS 1.1 Beta 1 (PRETTY_NAME, VERSION, and
+ VERSION_ID 1.1.0-beta1; issue and issue.net). The identity files are
+ generated from lcos-live packaging/lcos-release.conf by
+ packaging/lcos-identity.sh. Depends, pins and scripts unchanged from
+ 1.1.0-4. Beta builds are published only to lcos-beta, not the 1.0.x
+ apt suite. Editor 2026-12-02.
+ 1.1.0-6: os-release VERSION is "1.1 Beta 1" and no longer includes
+ the base-distro codename, so tools that display VERSION (rather than
+ PRETTY_NAME) do not show it. PRETTY_NAME, issue, and issue.net are
+ unchanged. VERSION_CODENAME is unchanged (internal apt/bootstrap
+ identifier). Depends, pins and scripts unchanged from 1.1.0-5.
+ Editor 2026-12-06.
+ 1.1.0-7: 1.1.0-6 (no codename in VERSION) plus the boot menu
+ fixes (lcos-live PR #25): ships
+ /etc/apt/apt.conf.d/90lcos-refind-no-esp and, on configure, preseeds
+ refind/install_to_esp=false so installing refind
+ (including because lcos-bootmenu depends on it) does not write the
+ EFI system partition. On a real BIOS machine, if
+ /boot/grub/i386-pc/core.img exists and grub-pc/install_devices is
+ empty, postinst records the disk from grub-probe so a later
+ non-interactive grub-pc upgrade does not stop apt (#212). The ISO
+ chroot is skipped. Not for the 1.0.x apt suite. Editor 2026-12-03;
+ merged with 1.1.0-6 2026-12-09.
 
 Package: lcos-branding
 Architecture: all
@@ -450,20 +434,20 @@ Description: LCOS 1.1.0 artwork (wallpapers, splash, logos, Plymouth)
 
 Package: lcos-desktop-config
 Architecture: all
-Version: 1.1.0-4
+Version: 1.1.0-6
 Priority: optional
 Section: x11
 Maintainer: LCOS <lcos@lunduke.com>
-Installed-Size: 524
-Depends: lcos-branding (>= 0.7), lcos-theme-clearlooks (>= 0.7), lcos-settings (>= 1.1.0-1), lunduke-terminal, lunduke-video
+Installed-Size: 600
+Depends: lcos-branding (>= 0.7), lcos-theme-clearlooks (>= 0.7), lcos-settings (>= 1.1.0-4), lunduke-terminal, lunduke-video
 Recommends: elementary-xfce-icon-theme, gtk2-engines
 Replaces: libgarcon-common, xfce4-panel, xfce4-helpers, xfce4-settings
-Filename: pool-beta/main/l/lcos-desktop-config/lcos-desktop-config_1.1.0-4_all.deb
-Size: 35304
-MD5sum: eec6ad068bc31205a5b9aa7253509366
-SHA1: 1ed9b0a7667af24154f241abac4a60be8ad23967
-SHA256: 61c16048464bfb15853dc1047fb3d3cfe8252b7832a075cb17810ea65af6890f
-SHA512: 348291e697ee3029c3df0e8a65b004952b5d7e3b62800596e1987205b035b5f2880162972fe6e78d7abdcc2ff78d6998c45b6583c1fed409df07376d9523be14
+Filename: pool-beta/main/l/lcos-desktop-config/lcos-desktop-config_1.1.0-6_all.deb
+Size: 44612
+MD5sum: e5e9a9b1720d51e7504c6a9a51d96193
+SHA1: 8c277cdbc537ace4654d153a879e39304e41780d
+SHA256: 7abfd19596a89eecaa8f2ffb30661a9ed4a197918d0993ec7262f40db7085ef1
+SHA512: 67a0e1d1efd8b4d40cd1948f8c3a5ff76566a6127b5834136bf050155953b982521f3a02ffc1e4f5b05fc90f55410e60a419eac868a56b9ae30ff63e180adfd3
 Homepage: https://lunduke.com
 Description: LCOS XFCE defaults (xdg, skel, wallpaper, menus)
  System and skel XFCE look: xfconf XML, panel default.xml, helpers.rc,
@@ -567,23 +551,80 @@ Description: LCOS XFCE defaults (xdg, skel, wallpaper, menus)
  defaults name. VLC is no longer on the ISO; an upgraded system keeps
  an installed VLC. Editor 2026-11-28.
  .
+ 1.1.0-5 (LCOS 1.1 beta only): the XFCE Settings menu is gone.
+ LCOS Command Center sits at the top level of the Software menu, under
+ Run Program. The Settings and Screensavers submenus are deleted in
+ /etc/xdg/menus/xfce-applications.menu, and the catch-all Other menu
+ excludes settings-only categories so nothing lands there. Thunar
+ Preferences, Clipboard Manager Settings, Xfce Screensaver, Settings
+ Editor and Xfce Terminal Settings are hidden with NoDisplay files in
+ /usr/local/share/applications (Settings Editor stays installed and
+ Command Center's Overview opens it). Check for updates and Synaptic
+ get overrides without the Settings category, so they show in System
+ only. Xfce Terminal, Clipboard Manager and Sensor Viewer are hidden
+ too: those packages are no longer on the ISO, and an upgraded system
+ keeps them but no longer lists them. Programs that open settings
+ dialogs by name are diverted (dpkg-divert --package
+ lcos-desktop-config --rename, real program at /usr/bin/<prog>.lcos)
+ and /usr/bin/<prog> links to /usr/libexec/lcos-desktop-config/
+ cc-redirect, which opens the matching Command Center page:
+ xfce4-settings-manager, xfce4-appearance-settings,
+ xfce4-keyboard-settings, xfce4-mouse-settings,
+ xfce4-accessibility-settings, xfce4-mime-settings,
+ xfce4-session-settings, xfwm4-settings, xfwm4-tweaks-settings,
+ xfdesktop-settings (desktop right-click Desktop Settings),
+ xfce4-power-manager-settings (power plugin), xfce4-screensaver-
+ preferences, xfce4-notifyd-config (notification plugin),
+ thunar-volman-settings, nm-connection-editor (nm-applet Edit
+ Connections) and system-config-printer. A program is diverted only
+ while its package is installed; file triggers keep that true when
+ those packages are installed, upgraded or removed, and remove/purge
+ undo every diversion. The panel volume plugin's mixer-command is
+ lcos-settings --page=sound in /etc/xdg and skel panel defaults; for
+ an existing user whose panel config does not set it, xfconf takes the
+ /etc/xdg value (home files are not edited). /etc/xdg/lcos/autostart/
+ blueman.desktop (Hidden=true) stops the blueman applet on upgraded
+ systems; Command Center has its own pairing agent. Depends on
+ lcos-settings (>= 1.1.0-4) for the Network, Printers, Bluetooth,
+ Power and Sound pages these redirects open. Editor 2026-12-04.
+ .
+ 1.1.0-6 (LCOS 1.1 beta only): cc-redirect passes
+ nm-connection-editor --edit=<uuid> through as --connection=<uuid>
+ so Command Center can select that connection. pavucontrol,
+ blueman-manager and blueman-adapters are diverted the same way
+ (an upgraded Beta "Audio mixer…" button, and those binaries if
+ still installed, open Command Center). If /usr/bin/<prog>.lcos
+ already exists with no diversion, postinst removes it when it
+ matches the real program or is not owned by a package; otherwise
+ it warns and continues, so an upgrade cannot leave this package
+ unconfigured. Other settings is a submenu for third-party tools
+ whose only categories are settings ones; the Settings submenu
+ stays deleted. On a stock install Other settings stays empty
+ (and therefore hidden); nothing LCOS ships populates it.
+ About This Computer is only at the top of the
+ Software menu, and Install LCOS is only in System (Calamares'
+ Install System entry is hidden). cc-redirect --real still runs
+ the diverted real program, for Command Center's own Advanced
+ buttons. The Hidden=true blueman autostart override is removed, so someone
+ who installs blueman later gets the applet. Editor 2026-12-06.
+ .
  Live-only installer bits are not included.
 
 Package: lcos-desktop
 Architecture: all
-Version: 0.9.4-1
+Version: 1.1.0-1
 Priority: optional
 Section: metapackages
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 28
-Depends: lcos-base (>= 0.7), lcos-desktop-config (>= 0.7), lcos-theme-clearlooks (>= 0.7), plymouth, libplymouth5, pulseaudio, pulseaudio-utils, pavucontrol, xfce4-pulseaudio-plugin, alsa-utils, xfce4-power-manager, xfce4-power-manager-plugins, upower, lcos-appimage-thumbnailer (>= 0.7), tumbler
+Depends: lcos-base (>= 0.7), lcos-desktop-config (>= 1.1.0-5), lcos-theme-clearlooks (>= 0.7), plymouth, libplymouth5, pulseaudio, pulseaudio-utils, xfce4-pulseaudio-plugin, alsa-utils, xfce4-power-manager, xfce4-power-manager-plugins, upower, lcos-appimage-thumbnailer (>= 0.7), tumbler
 Recommends: xfce4, lightdm, lightdm-gtk-greeter, elementary-xfce-icon-theme, gtk2-engines, lcos-zork, micropolis, lunduke-paint
-Filename: pool-beta/main/l/lcos-desktop/lcos-desktop_0.9.4-1_all.deb
-Size: 2044
-MD5sum: 66109c6a8170da632e6e97141961eb96
-SHA1: 0fdd5893cc04ef095a41522d329dfd0aeb013001
-SHA256: 56fd3cd0710f0dfa26d9ee73c64132dee7ad2e1090af1a1a889d0843aa068ff2
-SHA512: e1042ce3e6de651064e4f5edde9ede3b1bd41c8fa39708c2b48d2a398eeebb2b5b82b5ea1bfda58f95046572f87ad3498e4acbbf910a7141071f5d0e1e29486f
+Filename: pool-beta/main/l/lcos-desktop/lcos-desktop_1.1.0-1_all.deb
+Size: 2440
+MD5sum: a93c138f6f029855392b592e28dfadce
+SHA1: b7f054aaa057fd1ff062e184c7c5e52ec72c4965
+SHA256: 3fdeaeaec141b57d4d39c663753434cabac73ebbf6a130d4ee9acc417ed87d4f
+SHA512: 14992786bb71dd259558c9be86e56b2649715aff0e8c3618a6aa2b30ad7f69702cbc9cb75271d630be1b5aa122b8c9c0b152aecf61bc2c477256b55a68a0ff72
 Homepage: https://lunduke.com
 Description: LCOS XFCE desktop edition metapackage
  Pulls LCOS identity, XFCE look, and Clearlooks. Depends on
@@ -591,6 +632,12 @@ Description: LCOS XFCE desktop edition metapackage
  thumbnailer/tumbler so upgrades get boot splash and media bits. Recommends
  the XFCE/LightDM stack plus Zork, Micropolis, and Lunduke Paint. Does not
  depend on Calamares or live-config installer bits.
+ .
+ 1.1.0-1 (LCOS 1.1 beta only): no longer depends on pavucontrol.
+ Command Center's Sound page covers it, and the panel volume plugin's
+ mixer button opens that page (lcos-desktop-config 1.1.0-5, which this
+ version requires). An upgraded system keeps an installed pavucontrol.
+ Editor 2026-12-04.
 
 Package: lcos-theme-clearlooks
 Architecture: all
@@ -632,25 +679,54 @@ Description: Zork I–III for LCOS (frotz + Lunduke Terminal)
 
 Package: lunduke-linux-kernel
 Architecture: all
-Version: 7.3.6-lcos34
+Version: 7.3.8-lcos36
 Priority: optional
 Section: metapackages
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 28
-Depends: linux-image-7.3.6-lunduke (= 7.3.6-lcos34)
-Recommends: linux-headers-7.3.6-lunduke (= 7.3.6-lcos34)
-Filename: pool-beta/main/l/lunduke-linux-kernel/lunduke-linux-kernel_7.3.6-lcos34_all.deb
-Size: 5408
-MD5sum: 1d9fd54eb5f4fb714d09fa997273171e
-SHA1: d1a563ae2d5469cb81ec3ab0239bdde9c849622d
-SHA256: 18a982721cafc08c97221e91922767c4cf8113e9a1a3bb61d1bbe43fe6b3fab0
-SHA512: ad56ce986efacb649bac96ab9efb328fd0035e46475b6ac2688a8733d95688f61e579961973504890faf9ade4ad143247158af085dd27770df2160f44872c7e1
+Depends: linux-image-7.3.8-lunduke (= 7.3.8-lcos36)
+Recommends: linux-headers-7.3.8-lunduke (= 7.3.8-lcos36)
+Filename: pool-beta/main/l/lunduke-linux-kernel/lunduke-linux-kernel_7.3.8-lcos36_all.deb
+Size: 6404
+MD5sum: a49fc4b85fe3b60f8a234949d8d0653c
+SHA1: 342da76c9cacf5427e5bc94e18253132cfcae35d
+SHA256: 4f835e09e839532b80b48a1e782f56a86a7c06af2d577b119742543479c2d3cb
+SHA512: 1a0d01ef63a6cd75c32c9a12a4d126c09874d00203d2bc5c35461b0fec9fe3553a888cb944789cd3991a6ce524da7b71273830401000614a62153b51d339ff0b
 Homepage: https://lunduke.com
 Description: Lunduke's Linux Kernel for LCOS
- Lunduke's Linux Kernel — LCOS kernel package (ABI lcos34).
+ Lunduke's Linux Kernel — LCOS kernel package (ABI lcos36).
  .
- Installs linux-image-7.3.6-lunduke. Headers are recommended for
+ Installs linux-image-7.3.8-lunduke. Headers are recommended for
  building out-of-tree modules.
+ .
+ lcos36 (LCOS 1.1 development, editor 2026-12-09) moves to upstream
+ Linux 7.3.8, the next 7.3.y stable release (742 fixes, including
+ use-after-free and overflow fixes in Bluetooth, KEYS, ext4, smb,
+ ksmbd, fuse, btrfs, tg3 and BPF). Config is lcos35 carried forward
+ with make olddefconfig and no option changes. The kernel release
+ is now 7.3.8-lunduke, so the package names change to
+ linux-image-7.3.8-lunduke and linux-headers-7.3.8-lunduke, which
+ install beside 7.3.7-lunduke. No source patches. No Forced Rust.
+ .
+ lcos35 (LCOS 1.1 development) moves to upstream Linux 7.3.7.
+ 7.3.7 reverts the nouveau gf100 vbios change that hangs
+ GM108/GP108 laptops (003b27b62bc4, Debian #1155040) and the
+ CS4208 quirk that matched unrelated machines (e391625fc71c),
+ and includes the legacy VGA text fix (3b4c98b47ba7) and the
+ NVIDIA Fermi copy-engine fix (a2b7b707d75e). No extra source
+ patches. Config is lcos34 carried forward with make olddefconfig,
+ plus F2FS with xattr, POSIX ACL, security labels and compression
+ (LCOS#162), AMD SPI (SPI_MEM, SPI_AMD) and serial-multi-instantiate
+ for CS35L41 speaker amps, Huion/XP-Pen (HID_UCLOGIC), the ChromeOS
+ EC set for Framework laptops and Chromebooks (LPC, keyboard
+ backlight, charge control, sensor hub, sysfs, hwmon, debugfs,
+ USB-PD and Type-C, plus chromeos_acpi and chromeos_tbmc), the
+ Senary Tech HDA codec, NVIDIA WMI EC backlight, Silead
+ touchscreens, and CAN (LCOS#204: raw, bcm, gw, vcan, slcan, gs_usb,
+ peak_usb, kvaser_usb, 8dev_usb, mcp251x). The kernel release is
+ now 7.3.7-lunduke, so the package names change to
+ linux-image-7.3.7-lunduke and linux-headers-7.3.7-lunduke, which
+ install beside 7.3.6-lunduke. No Forced Rust.
  .
  lcos34 (LCOS 1.1 development, editor 2026-11-27) moves to upstream
  Linux 7.3.6, the latest 7.3.y stable release (7.3 is expected to be
@@ -766,46 +842,46 @@ Description: Lunduke's Linux Kernel for LCOS
 
 Package: xserver-xlibre-common
 Architecture: all
-Version: 2:25.1.11-1+lcos3
+Version: 2:25.2.4-1+lcos1
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: xlibre-server
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 96
-Provides: xserver-common (= 2:25.1.11-1+lcos3)
+Provides: xserver-common (= 2:25.2.4-1+lcos1)
 Depends: xlibre-x11-common, xkb-data, x11-xkb-utils
 Recommends: xfonts-base, xauth
 Conflicts: xserver-common
 Replaces: xserver-xorg-core (<< 2:1.5.2)
-Filename: pool-beta/main/x/xlibre-server/xserver-xlibre-common_25.1.11-1+lcos3_all.deb
-Size: 17032
-MD5sum: 39c6f2481157088488c8ff4dab8d4609
-SHA1: a22bcbe4c27e7b7a1ac42f220d0a4a2e6c9d4e33
-SHA256: 430fc544b28fb06f05baef46c9dd3e420114eca2817dbed57b23ebda44fc01c3
-SHA512: 4ec43875c7a40aedeffa8485d643e28b75bb38426094f8cbb551a023ce143f1b7742e8806fe871b904fdb4fb6379aed24c6b9d590cbc62b9dfea7456d74dc9b5
+Filename: pool-beta/main/x/xlibre-server/xserver-xlibre-common_25.2.4-1+lcos1_all.deb
+Size: 17256
+MD5sum: 7c64ee3a0538b3f27d16a0aff2488a91
+SHA1: 46ab1aeef0cef63552caa7f641cd19516db85c70
+SHA256: 4825377723fd6134c146b6e2b05ae8e87dbca1524462ec4e31316076cf1ec963
+SHA512: f2814d43815889082e88ecd9b29990bdc641c62bb0ce3070bf9829c490a49c67b57183043564cdf20e24d403289867eecbc2b686d98440e6baa28368e9cfc58f
 Homepage: https://github.com/X11Libre
 Description: common files used by various X servers
  This package provides files necessary for all XLibre based X servers.
 
 Package: xlibre-x11-common
 Architecture: all
-Version: 1:25.1.11-1+lcos3
+Version: 1:25.2.4-1+lcos1
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: xlibre
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 176
-Provides: x11-common (= 1:25.1.11-1+lcos3)
+Provides: x11-common (= 1:25.2.4-1+lcos1)
 Depends: lsb-base
 Conflicts: x11-common
-Filename: pool-beta/main/x/xlibre/xlibre-x11-common_25.1.11-1+lcos3_all.deb
-Size: 18428
-MD5sum: 07a31744bdb613b8515ece3d1df32e28
-SHA1: fbd087064351599137f60e389e9f103d4f14a64a
-SHA256: c5d9fb765810145720afaba0989d23654c0c0d59ba5d2717907af655a168067e
-SHA512: cff49d01ed53fec8858388beb23f762c06549c8974957e28481dfea2dc34e5f5693a454d159390c9560fb72662af78848a5b9e512ff7e5a3054160a20be075f3
+Filename: pool-beta/main/x/xlibre/xlibre-x11-common_25.2.4-1+lcos1_all.deb
+Size: 18436
+MD5sum: 8f66cfe0a293309a346a32fee3201709
+SHA1: 7f89ba0d190353099b3567a39c23308495dfe791
+SHA256: 1c828c0dbfe7e6ac9c0ec7377888ab1edb25aae44fbc6408fe59156a09e037d8
+SHA512: 566cc395013511df304e8993ce13e11e904e080dec504a398c707658a676898a2b8bbcf749a56a7cfaacfe7735242c92ac23b0e546a83b3ea548c30034c9ad40
 Homepage: https://github.com/X11Libre
 Description: X Window System (X.Org) infrastructure
  x11-common contains the filesystem infrastructure required for further

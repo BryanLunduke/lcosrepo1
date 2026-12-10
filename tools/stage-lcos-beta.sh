@@ -11,7 +11,14 @@
 #     (byte-identical copies; git stores identical files once).
 set -euo pipefail
 REPO=$(realpath "$1"); LIVE=$(realpath "$2")
-AF=${AF:-/workspace/lcos-1.1-beta-plan/tools/x/usr/bin/apt-ftparchive}
+AF=${AF:-$(command -v apt-ftparchive || echo /workspace/lcos-1.1-beta-plan/tools/x/usr/bin/apt-ftparchive)}
+[ -x "$AF" ] || { echo "apt-ftparchive not found (set AF=)" >&2; exit 1; }
+# The ISO recipe's debs must match its own SHA256SUMS (every top-level deb listed, all OK).
+[ -f "$LIVE/config/packages.chroot/SHA256SUMS" ] || { echo "lcos-live SHA256SUMS missing" >&2; exit 1; }
+( cd "$LIVE/config/packages.chroot" && sha256sum -c --quiet SHA256SUMS )
+for f in "$LIVE"/config/packages.chroot/*.deb; do
+	grep -q "  $(basename "$f")\$" "$LIVE/config/packages.chroot/SHA256SUMS" || { echo "not in lcos-live SHA256SUMS: $f" >&2; exit 1; }
+done
 cd "$REPO/apt"
 before=$(cd dists/excalibur && sha256sum InRelease Release Release.gpg main/*/Packages* | sha256sum)
 rm -rf pool-beta dists/lcos-beta
