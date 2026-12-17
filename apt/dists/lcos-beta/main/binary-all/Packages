@@ -1,3 +1,30 @@
+Package: alsa-ucm-conf
+Architecture: all
+Version: 1.2.14-1+lcos1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>
+Installed-Size: 1353
+Depends: libasound2t64
+Filename: pool-beta/main/a/alsa-ucm-conf/alsa-ucm-conf_1.2.14-1+lcos1_all.deb
+Size: 93044
+MD5sum: 38dd83334c9f2d4aa24bc64a42b8dcb4
+SHA1: ee825aa4ac40c0562f7e9b3712d1809590ca2cb2
+SHA256: ef259633cef7a16974ccb6ae11c64dc849933ed1fa96dd874b164efc72667f36
+SHA512: b20b74fb753c96ffd7ba3a64c0568fe5530a07abbe266713ad2f2321c089e8a16f3ab63b90a137e33bf54840f5cf1a5617d53520939de7ea09e281635792e30f
+Homepage: https://www.alsa-project.org/
+Description: ALSA Use Case Manager configuration files
+ This package contains ALSA Use Case Manager configuration of audio
+ input/output names and routing for specific audio hardware. They can be
+ used with the alsaucm tool.
+ .
+ Installing these configuration files is absolutely necessary to make some
+ sound hardware work. Its installation is highly recommended in order to
+ use ALSA-backed hardware.
+ .
+ ALSA is the Advanced Linux Sound Architecture.
+
 Package: firmware-amd-graphics
 Architecture: all
 Version: 20260916-1~bpo13+1
@@ -434,20 +461,20 @@ Description: LCOS 1.1.0 artwork (wallpapers, splash, logos, Plymouth)
 
 Package: lcos-desktop-config
 Architecture: all
-Version: 1.1.0-6
+Version: 1.1.0-7
 Priority: optional
 Section: x11
 Maintainer: LCOS <lcos@lunduke.com>
-Installed-Size: 600
+Installed-Size: 616
 Depends: lcos-branding (>= 0.7), lcos-theme-clearlooks (>= 0.7), lcos-settings (>= 1.1.0-4), lunduke-terminal, lunduke-video
 Recommends: elementary-xfce-icon-theme, gtk2-engines
 Replaces: libgarcon-common, xfce4-panel, xfce4-helpers, xfce4-settings
-Filename: pool-beta/main/l/lcos-desktop-config/lcos-desktop-config_1.1.0-6_all.deb
-Size: 44612
-MD5sum: e5e9a9b1720d51e7504c6a9a51d96193
-SHA1: 8c277cdbc537ace4654d153a879e39304e41780d
-SHA256: 7abfd19596a89eecaa8f2ffb30661a9ed4a197918d0993ec7262f40db7085ef1
-SHA512: 67a0e1d1efd8b4d40cd1948f8c3a5ff76566a6127b5834136bf050155953b982521f3a02ffc1e4f5b05fc90f55410e60a419eac868a56b9ae30ff63e180adfd3
+Filename: pool-beta/main/l/lcos-desktop-config/lcos-desktop-config_1.1.0-7_all.deb
+Size: 45252
+MD5sum: 96c9a5c858310e863658b87b24a3a528
+SHA1: 3ac1de0120656843c21cf93bdd8ac3b410202331
+SHA256: 99552e012a7ecf4e06104e50719825c4f276b034b89c56cbe66f149eb5ea9541
+SHA512: e268f413bcb000bb7695b0579617df5150ac6718bb1631124b3e58f2f13e894d873b0325d1a23ca843013e9fe283d128248aee77d7e52b3faa2ecd3a27feac41
 Homepage: https://lunduke.com
 Description: LCOS XFCE defaults (xdg, skel, wallpaper, menus)
  System and skel XFCE look: xfconf XML, panel default.xml, helpers.rc,
@@ -679,25 +706,40 @@ Description: Zork I–III for LCOS (frotz + Lunduke Terminal)
 
 Package: lunduke-linux-kernel
 Architecture: all
-Version: 7.3.8-lcos36
+Version: 7.3.8-lcos38.1
 Priority: optional
 Section: metapackages
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 28
-Depends: linux-image-7.3.8-lunduke (= 7.3.8-lcos36)
-Recommends: linux-headers-7.3.8-lunduke (= 7.3.8-lcos36)
-Filename: pool-beta/main/l/lunduke-linux-kernel/lunduke-linux-kernel_7.3.8-lcos36_all.deb
-Size: 6404
-MD5sum: a49fc4b85fe3b60f8a234949d8d0653c
-SHA1: 342da76c9cacf5427e5bc94e18253132cfcae35d
-SHA256: 4f835e09e839532b80b48a1e782f56a86a7c06af2d577b119742543479c2d3cb
-SHA512: 1a0d01ef63a6cd75c32c9a12a4d126c09874d00203d2bc5c35461b0fec9fe3553a888cb944789cd3991a6ce524da7b71273830401000614a62153b51d339ff0b
+Depends: linux-image-7.3.8-lunduke (= 7.3.8-lcos38)
+Recommends: linux-headers-7.3.8-lunduke (= 7.3.8-lcos38)
+Filename: pool-beta/main/l/lunduke-linux-kernel/lunduke-linux-kernel_7.3.8-lcos38.1_all.deb
+Size: 7004
+MD5sum: 1a6ed4db3824447c6eeed1690d6b5dba
+SHA1: 5ba6a81b4f06c9b839f9be1f80a618e1b6e5c0b2
+SHA256: 2b880af98d254806e2d300081801ca4fbf52a8e8f5c5e39a0920d89a0500d0c0
+SHA512: 7e62acf637183347f0b6253524d265f01440cb3e6492e1df847f087ae91c0959b058c1a0188073f645065288e6869af3199cd567733fa55450a4c2191a265432
 Homepage: https://lunduke.com
 Description: Lunduke's Linux Kernel for LCOS
- Lunduke's Linux Kernel — LCOS kernel package (ABI lcos36).
+ Lunduke's Linux Kernel — LCOS kernel package (ABI lcos38).
  .
  Installs linux-image-7.3.8-lunduke. Headers are recommended for
  building out-of-tree modules.
+ .
+ lcos38 (LCOS 1.1 development) is a hardware enablement round on
+ the same Linux 7.3.8. It turns on the Cirrus CS42L43 pinctrl and SPI
+ drivers (Dell XPS 13 woofer amps), CS35L56 over I2C and the SDCA
+ class driver, Intel IPU7 cameras with the LJCA/USBIO bridges, AMD
+ ISP4 cameras and the XDNA NPU, more laptop platform drivers (Lenovo
+ WMI, TUXEDO, Huawei, Surface, ChromeOS EC, handhelds, x86 tablets),
+ EXTCON, PWM, GPIO keys and LEDs, PCIe AER/DPC, i2c-dev, NTSYNC,
+ HID vendor and sensor drivers, and more USB-C, storage, Wi-Fi and
+ Ethernet drivers. 391 config lines, no source patches.
+ .
+ lcos37 (LCOS 1.1 development) adds RIPEMD-160 (CONFIG_CRYPTO_RMD160=m,
+ module rmd160) so VeraCrypt and TrueCrypt containers that use the
+ RIPEMD-160 hash open through tcplay and cryptsetup tcrypt. It is the
+ only config change from lcos36: same Linux 7.3.8, no source patches.
  .
  lcos36 (LCOS 1.1 development, editor 2026-12-09) moves to upstream
  Linux 7.3.8, the next 7.3.y stable release (742 fixes, including
