@@ -187,19 +187,19 @@ Description: LCOS archive signing keyring and overlay apt source (1.1 Beta)
 
 Package: lcos-base
 Architecture: all
-Version: 1.1.0-7
+Version: 1.1.0-9
 Priority: optional
 Section: admin
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 244
-Depends: lcos-archive-keyring (>= 0.7), lcos-branding (>= 0.9-1), eject, cifs-utils, keyutils, gvfs-backends, dialog, xfce4-screensaver, xarchiver, thunar-archive-plugin, exfatprogs, xdg-desktop-portal-gtk, fonts-noto-color-emoji, firmware-iwlwifi, firmware-intel-sound, firmware-intel-graphics, fwupd, thermald, iio-sensor-proxy, switcheroo-control, ipp-usb, sane-airscan, intel-media-va-driver, zstd, console-setup, at-spi2-core, 7zip, x11-utils, libnss-mdns, system-config-printer, cups-pk-helper, fdisk, ntfs-3g, libmtp-runtime, gdebi, usbutils, less, libegl1
+Depends: lcos-archive-keyring (>= 0.7), lcos-branding (>= 0.9-1), lcos-bootmenu (>= 1.1.0-6), eject, cifs-utils, keyutils, gvfs-backends, dialog, xfce4-screensaver, xarchiver, thunar-archive-plugin, exfatprogs, xdg-desktop-portal-gtk, fonts-noto-color-emoji, firmware-iwlwifi, firmware-intel-sound, firmware-intel-graphics, fwupd, thermald, iio-sensor-proxy, switcheroo-control, ipp-usb, sane-airscan, intel-media-va-driver, zstd, console-setup, at-spi2-core, 7zip, x11-utils, libnss-mdns, system-config-printer, cups-pk-helper, fdisk, ntfs-3g, libmtp-runtime, gdebi, usbutils, less, libegl1
 Replaces: base-files
-Filename: pool-beta/main/l/lcos-base/lcos-base_1.1.0-7_all.deb
-Size: 31480
-MD5sum: b1f8455f260d0214c62ed445e99ba7e4
-SHA1: c1eed18c24d5de2b44bb05578bce27aa747154ae
-SHA256: 0494d00341d0dce9c49c393cf572f35eb86ea8b8ea033cd7631d7f1b5e3602db
-SHA512: 964b1df1fa8621e08bf6e248b9c2af50b83e8b02351ee59768bb5325902dbb14ac17c8b43756b6f2575f423302cc8084b328e8cf6013e48f178d48d436ad068c
+Filename: pool-beta/main/l/lcos-base/lcos-base_1.1.0-9_all.deb
+Size: 32828
+MD5sum: 1660dc8cce9b5e3d7aae06fd192f70db
+SHA1: 0af736fbe7ee598669adb99598b1b0fcddcb899e
+SHA256: 0dd95ac4dc6bca3c3d58b78bd8a1fbf789d309be43f10e87e5753ba4c41c5fb4
+SHA512: 0c243639dcc0ed6d5e27f76a13bbf43e537cbf9a810fae926659d970ed33b11c617a20a1f816dc952fe7b13530afa2a3cf5dc3974417dcaf18e65bf10d48cb18
 Homepage: https://lunduke.com
 Description: LCOS identity, GRUB drop-in, X/boot-order system config
  os-release / issue (LCOS 1.1 track), lcos-write-os-release,
@@ -411,24 +411,40 @@ Description: LCOS identity, GRUB drop-in, X/boot-order system config
  non-interactive grub-pc upgrade does not stop apt (#212). The ISO
  chroot is skipped. Not for the 1.0.x apt suite. Editor 2026-12-03;
  merged with 1.1.0-6 2026-12-09.
+ 1.1.0-8: Depends lcos-bootmenu (>= 1.1.0-6) so a 1.0.x → 1.1 upgrade
+ through the Updates tool (--no-install-recommends) installs the boot
+ menu package. preinst preseeds refind/install_to_esp=false before
+ later packages in the same apt run configure. The apt snippet
+ /etc/apt/apt.conf.d/90lcos-refind-no-esp is unchanged. Not for the
+ 1.0.x apt suite. Editor 2026-12-23.
+ 1.1.0-9: on a real Legacy BIOS machine, preinst records
+ grub-pc/install_devices when that answer is empty, and clears stale
+ grub-pc/install_devices_empty and install_devices_failed_upgrade
+ flags, before grub-pc configures in the same apt run. 1.1.0-7 did
+ this in postinst, which is too late: dpkg configures grub-pc first,
+ grub-pc stays half-configured, and apt-get upgrade exits 100.
+ postinst keeps the same seed as a no-op once the answer is set.
+ Chroot, ISO live-build, DPKG_ROOT, live USB, and UEFI are skipped.
+ The refind/install_to_esp=false preseed is unchanged. Not for the
+ 1.0.x apt suite. Editor 2026-12-24.
 
 Package: lcos-branding
 Architecture: all
-Version: 1.1.0-1
+Version: 1.1.0-2
 Priority: optional
 Section: x11
 Maintainer: LCOS <lcos@lunduke.com>
-Installed-Size: 13464
+Installed-Size: 21984
 Provides: lcos-branding
 Depends: plymouth-label
 Conflicts: lcos-branding (<< 0.7)
 Replaces: lcos-branding (<< 0.7)
-Filename: pool-beta/main/l/lcos-branding/lcos-branding_1.1.0-1_all.deb
-Size: 7894356
-MD5sum: c97439fdc3feeae5400c7595b64df7be
-SHA1: 57285e08aadada6a3eadb70b5407294f6870a4db
-SHA256: a3402ca3a52af36e354629fb3d4a0d7a97b50387afb93936b3918452fecdac02
-SHA512: d62caf85e9eee2874b9a559cc61d6addb6b7eb718102ef0a7855b1ac1d604dcec3549215f96eee78f251ea88934d2cedd030fa7cac748bad6e2ab84429f18a1e
+Filename: pool-beta/main/l/lcos-branding/lcos-branding_1.1.0-2_all.deb
+Size: 16419060
+MD5sum: 5637fd03448263ac1e6a8d06af773f53
+SHA1: 9f6c1bfdbaac0575faa8252c37211b3b3b54a618
+SHA256: 5a46893397dd660a2ae7fe934eae1c3b048ae8efa3f4af3910913b241db9e94f
+SHA512: 3231b928d55f799a8550e1bdabc21fe1b68a1c2b9a3cd265dd3cb4514284b8e8b94badf11fa309df88671d86a6ec5db0b858d9b54fb1104d96a4e99924c923e2
 Homepage: https://lunduke.com
 Description: LCOS 1.1.0 artwork (wallpapers, splash, logos, Plymouth)
  LCOS 1.1.0 artwork: stock wallpaper (jpg), synthwave nebula-grid, 4K wood
@@ -461,20 +477,20 @@ Description: LCOS 1.1.0 artwork (wallpapers, splash, logos, Plymouth)
 
 Package: lcos-desktop-config
 Architecture: all
-Version: 1.1.0-7
+Version: 1.1.0-9
 Priority: optional
 Section: x11
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 616
-Depends: lcos-branding (>= 0.7), lcos-theme-clearlooks (>= 0.7), lcos-settings (>= 1.1.0-4), lunduke-terminal, lunduke-video
+Depends: lcos-branding (>= 0.7), lcos-theme-clearlooks (>= 0.7), lcos-settings (>= 1.1.0-4), lunduke-terminal, lunduke-video, mesa-utils
 Recommends: elementary-xfce-icon-theme, gtk2-engines
 Replaces: libgarcon-common, xfce4-panel, xfce4-helpers, xfce4-settings
-Filename: pool-beta/main/l/lcos-desktop-config/lcos-desktop-config_1.1.0-7_all.deb
-Size: 45252
-MD5sum: 96c9a5c858310e863658b87b24a3a528
-SHA1: 3ac1de0120656843c21cf93bdd8ac3b410202331
-SHA256: 99552e012a7ecf4e06104e50719825c4f276b034b89c56cbe66f149eb5ea9541
-SHA512: e268f413bcb000bb7695b0579617df5150ac6718bb1631124b3e58f2f13e894d873b0325d1a23ca843013e9fe283d128248aee77d7e52b3faa2ecd3a27feac41
+Filename: pool-beta/main/l/lcos-desktop-config/lcos-desktop-config_1.1.0-9_all.deb
+Size: 46144
+MD5sum: 16cb7bb0230e54b84c3f4935ede03001
+SHA1: a19e6b52fc0172826571023f01b100389dc09dba
+SHA256: 01f26193abebf199eabea0e506c57cb29f3937cc26f3eddd006239ef9c44cbc7
+SHA512: 7a814fd4e3555a0be35429629e85929729165d5bcfe871da7972e8ea267cde06f8e6dd09f3e7a14a9c3210ae5db6fc59025da69c88a476e0952128bd31f5898e
 Homepage: https://lunduke.com
 Description: LCOS XFCE defaults (xdg, skel, wallpaper, menus)
  System and skel XFCE look: xfconf XML, panel default.xml, helpers.rc,
@@ -635,6 +651,19 @@ Description: LCOS XFCE defaults (xdg, skel, wallpaper, menus)
  buttons. The Hidden=true blueman autostart override is removed, so someone
  who installs blueman later gets the applet. Editor 2026-12-06.
  .
+ 1.1.0-8 (LCOS 1.1 beta only): "Xfce Session (Wayland)" no longer
+ appears in the LightDM session menu (#209). postinst diverts
+ /usr/share/wayland-sessions/xfce-wayland.desktop to
+ xfce-wayland.desktop.disabled (dpkg-divert --package
+ lcos-desktop-config --rename); LightDM only lists *.desktop files,
+ and xfce4-session upgrades install the file at the diverted name.
+ Other Wayland sessions a user installs later still show up.
+ remove/purge undo the diversion. Editor 2026-12-21.
+ .
+ 1.1.0-9 (LCOS 1.1 beta only): Depends mesa-utils so a 1.0.x → 1.1
+ upgrade pulls glxinfo and glxgears (#177), matching fresh 1.1
+ installs. Editor 2026-12-24.
+ .
  Live-only installer bits are not included.
 
 Package: lcos-desktop
@@ -668,18 +697,18 @@ Description: LCOS XFCE desktop edition metapackage
 
 Package: lcos-theme-clearlooks
 Architecture: all
-Version: 0.9.4-1
+Version: 0.9.4-2
 Priority: optional
 Section: x11
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 1240
 Recommends: gtk2-engines
-Filename: pool-beta/main/l/lcos-theme-clearlooks/lcos-theme-clearlooks_0.9.4-1_all.deb
-Size: 86036
-MD5sum: d7ba210ea5fc894359c88493e393edce
-SHA1: e4d39c20c149bb587cf3eff681f94b71296e0fd4
-SHA256: e45543e702002b56aef3fc82f4431c0cfd417fd279b5a811673fccb12e7838df
-SHA512: 9a2535facb898ba05abc718cc4de41992470969a63e9366fbdd5f98c488da12ef55db8474e7271099d9a3810369ac6c370bfb2367bbc0f3d32b044583e2709b1
+Filename: pool-beta/main/l/lcos-theme-clearlooks/lcos-theme-clearlooks_0.9.4-2_all.deb
+Size: 86216
+MD5sum: ba24cd71fb420f3101230bd802a6c23b
+SHA1: cd8ebbdaa244bb663d5f718faf69004f0d8ad6b4
+SHA256: fcd380a56f15bd22da7847c3045b9113e94dfc19ca2e9b2f9a48c182266e6133
+SHA512: 54eeaaa419fc90f40ad05036480d56794fbe72b88fed6f4d585d62f6b186953c0d0e313d411ad2040bbafad15623f32312fea41bb3c7c406c9f509576454f54d
 Homepage: https://lunduke.com
 Description: Clearlooks and Clearlooks-Phenix themes for LCOS
  Vendored Clearlooks (xfwm4) and Clearlooks-Phenix (GTK2/3 + xfwm4)
