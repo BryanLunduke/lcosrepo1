@@ -1,0 +1,56 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64 i386
+Codename: lcos-beta
+Components: main
+Date: Wed, 30 Dec 2026 00:32:12 +0000
+Description: LCOS 1.1 Beta overlay (Beta ISOs only; not for LCOS 1.0.x)
+Label: LCOS Beta
+Origin: LCOS
+Suite: lcos-beta
+MD5Sum:
+ 4758ea2b8632b1c41897968edec51cb7            53185 main/binary-all/Packages
+ d007405d494c3cbb0f3f445082468660            20939 main/binary-all/Packages.gz
+ ebee209028e83c652751dfbe68a31825           100816 main/binary-amd64/Packages
+ ca3cd1218e9d5b96692081cdd95fd782            35658 main/binary-amd64/Packages.gz
+ 30955eeea79b220ce5c0d004f62d5a63            64550 main/binary-i386/Packages
+ c8b3098d98d81b43bcb76ac243fc500a            24468 main/binary-i386/Packages.gz
+SHA1:
+ d17864391ecf2e918237268ce76b335c288ccbae            53185 main/binary-all/Packages
+ 5accd235ebbf6a79fb87909be1fd16d35e9a9c78            20939 main/binary-all/Packages.gz
+ ea45f714aadb9f58a0357b50b12480f79aafa4f4           100816 main/binary-amd64/Packages
+ 6deaed85bd6803d341a07818444198968adc1a3b            35658 main/binary-amd64/Packages.gz
+ b1f826a0bf867849a871b99dbfbea4fc9aa15a72            64550 main/binary-i386/Packages
+ 36f29a0ab694eeac4f2a07c7c582c09276b879dd            24468 main/binary-i386/Packages.gz
+SHA256:
+ 4a9e5a302dbea37e56606bf7ea2cb990d9e72a48e307c296fd097760eee3a893            53185 main/binary-all/Packages
+ c1dc172b307b47f2e4be4cf3d63b87ee456f6230e661bef7b59ecb28288ac4c3            20939 main/binary-all/Packages.gz
+ bf248969d714342f2c56987e7d2581d88c504113fe02e731a85b7aa238e51a55           100816 main/binary-amd64/Packages
+ 071bc2de8a66c1248f7d98e6cbcb804a60fc72fa5187e719d5d97d8384795361            35658 main/binary-amd64/Packages.gz
+ 66926f3c3463ed9c34f54336f0f1d0edc0266d9eef607b1c1e6a3c6033b92e09            64550 main/binary-i386/Packages
+ f82485345f37670b2ecacb20897a75c098357e7baf20fc2db38b758107c97aef            24468 main/binary-i386/Packages.gz
+SHA512:
+ 28f4294e96c7dca449facfd9ffd524dd16282b95e53e37bd03916b1bc62b5bdc7295ec7899751d01232a3b49f900230266aa585e60ab8f82f2d11dfe87e7a233            53185 main/binary-all/Packages
+ eb35cd852776b1124d260713e0ac9175e67ecf495ea717d630e548ebf657116321bfa4db0cd3806c0e67090c35ab79225d83cec1f581b7b4ce58abb7933111a0            20939 main/binary-all/Packages.gz
+ d033c752a7a1695758e35f2df75a7599f193170ae8e89648ac34573f9440f28737331c2298e1a6ffa4b17dc1dca50a087f6836bc585ecc2156b398c91d17dc7e           100816 main/binary-amd64/Packages
+ aa2a475b57fadd2d30e09cc359e80bbf0a091082e2aff68a7ee6690c3716392f13a7db43f92171ab254eb7948ad32ef7bcf6ab1bfc8703ed8d2a576838de3763            35658 main/binary-amd64/Packages.gz
+ 7c84e07a50642bb0042fc6946f25ef6d9dc12d308daf87f08d28d21f7c3eb6259274810720e2de538d39df21f7f00218b6a2c8b1dba5a567c09545618196718e            64550 main/binary-i386/Packages
+ 029478cceaefa96c766a8bac39431dc1eed4391433bde3cbf97b408b71509611c94e2a551d9333378b7716c96705eea3b8b6cb0e77521d89105d2d2e88432d06            24468 main/binary-i386/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAEBCAA5FiEEWgHUvc3R4VMdRWp1YNbn9svW1XIFAms0asobFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEGDW5/bL1tVyaHoP/1VQVNvUXa3LMfZ8Vw/W
+QOZkURfe2N6kYKjEj8rPKRfEWxEdbHiR0L3ssIR0rCQRwub9ejbu4jHEgZBqmUfU
+rPy/MzaEk3NUYLLHR3bJtRER2+/ewzIgigTCdwogXyeDXQ4uj3Gg9rY6PkoxZZ/2
+McJd90PLwzz8scT2ueTJNjhyavQNtZ2Kp8Lp0HbDRTNcxOPVIAdD7sE47yy+1Ved
+Ts4SXw9BCqj4BnvLUkORu7RS6WkgCnoLJ2zYpaIr0xeAFSXfNFg+YnNIL2t4CmUS
+6HERzhD9WBJBvoNcXzoBP29nQ8bbL+XnbDwzlvgCh1vZPo8h+br+85QMdcSd3NjF
+WlesyWOtCv+m1hKcIozSSWl4ieyTKpCdBguQPGVPLtV/x0bEO8PR6jZvmD2O3xyV
+pfKkL1f+7U33hjFgI4ZPJa0kg6MbMmJxmxDwV3gyvNVmHEITPbyWJpIkndLARVyo
+oydq96thKfJMp7D2dbH0I3X9GH0sDi98BRo+WBpHyYOA4wEkYulWwD5vStaWalsr
+R0XZjyH7iDuowma3ifu/vJ3Gfe4A1PIQhjPU1SQqaDs7P0d+wmJhKZSxy1Pi6uAE
+O5OVZjuTcYRe5RkwGA53vuWq/J59rACQk4dZqy1XeZjNEFMNvrpAYya/M6lmntae
+xIH4+XW8XY5rPOz8VK/31zkG
+=6oVM
+-----END PGP SIGNATURE-----
