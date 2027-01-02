@@ -187,19 +187,19 @@ Description: LCOS archive signing keyring and overlay apt source (1.1 Beta)
 
 Package: lcos-base
 Architecture: all
-Version: 1.1.0-9
+Version: 1.1.0-10
 Priority: optional
 Section: admin
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 244
 Depends: lcos-archive-keyring (>= 0.7), lcos-branding (>= 0.9-1), lcos-bootmenu (>= 1.1.0-6), eject, cifs-utils, keyutils, gvfs-backends, dialog, xfce4-screensaver, xarchiver, thunar-archive-plugin, exfatprogs, xdg-desktop-portal-gtk, fonts-noto-color-emoji, firmware-iwlwifi, firmware-intel-sound, firmware-intel-graphics, fwupd, thermald, iio-sensor-proxy, switcheroo-control, ipp-usb, sane-airscan, intel-media-va-driver, zstd, console-setup, at-spi2-core, 7zip, x11-utils, libnss-mdns, system-config-printer, cups-pk-helper, fdisk, ntfs-3g, libmtp-runtime, gdebi, usbutils, less, libegl1
 Replaces: base-files
-Filename: pool-beta/main/l/lcos-base/lcos-base_1.1.0-9_all.deb
-Size: 32828
-MD5sum: 1660dc8cce9b5e3d7aae06fd192f70db
-SHA1: 0af736fbe7ee598669adb99598b1b0fcddcb899e
-SHA256: 0dd95ac4dc6bca3c3d58b78bd8a1fbf789d309be43f10e87e5753ba4c41c5fb4
-SHA512: 0c243639dcc0ed6d5e27f76a13bbf43e537cbf9a810fae926659d970ed33b11c617a20a1f816dc952fe7b13530afa2a3cf5dc3974417dcaf18e65bf10d48cb18
+Filename: pool-beta/main/l/lcos-base/lcos-base_1.1.0-10_all.deb
+Size: 33020
+MD5sum: 317208cac2c4d03aa13338f26d95a06c
+SHA1: 77c1343bed360eb34a5ef477e08a58d6b0771e16
+SHA256: 42e5eb4903616c0e1667b8147f608133345ece4ee656c8b80b021887598ade84
+SHA512: eeaeec519a6a495441ec5045b52c1c8f410a334800b6b9daba329bfdf2f5522d879d739ee5081dbf9739c4df0ab2567fe8a30aa931a0eae561e40e4c9996ead7
 Homepage: https://lunduke.com
 Description: LCOS identity, GRUB drop-in, X/boot-order system config
  os-release / issue (LCOS 1.1 track), lcos-write-os-release,
@@ -427,6 +427,13 @@ Description: LCOS identity, GRUB drop-in, X/boot-order system config
  Chroot, ISO live-build, DPKG_ROOT, live USB, and UEFI are skipped.
  The refind/install_to_esp=false preseed is unchanged. Not for the
  1.0.x apt suite. Editor 2026-12-24.
+ 1.1.0-10: final 1.1 identity. The "Beta 1" wording is dropped:
+ os-release PRETTY_NAME "LCOS 1.1", VERSION "1.1", VERSION_ID 1.1;
+ issue and issue.net "LCOS 1.1". The identity files are generated
+ from lcos-live packaging/lcos-release.conf by
+ packaging/lcos-identity.sh. VERSION_CODENAME is unchanged (internal
+ apt/bootstrap identifier). Depends, pins and scripts unchanged from
+ 1.1.0-9. Not for the 1.0.x apt suite. Editor 2026-12-29.
 
 Package: lcos-branding
 Architecture: all

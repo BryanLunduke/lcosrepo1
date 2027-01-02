@@ -187,19 +187,19 @@ Description: LCOS archive signing keyring and overlay apt source (1.1 Beta)
 
 Package: lcos-base
 Architecture: all
-Version: 1.1.0-9
+Version: 1.1.0-10
 Priority: optional
 Section: admin
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 244
 Depends: lcos-archive-keyring (>= 0.7), lcos-branding (>= 0.9-1), lcos-bootmenu (>= 1.1.0-6), eject, cifs-utils, keyutils, gvfs-backends, dialog, xfce4-screensaver, xarchiver, thunar-archive-plugin, exfatprogs, xdg-desktop-portal-gtk, fonts-noto-color-emoji, firmware-iwlwifi, firmware-intel-sound, firmware-intel-graphics, fwupd, thermald, iio-sensor-proxy, switcheroo-control, ipp-usb, sane-airscan, intel-media-va-driver, zstd, console-setup, at-spi2-core, 7zip, x11-utils, libnss-mdns, system-config-printer, cups-pk-helper, fdisk, ntfs-3g, libmtp-runtime, gdebi, usbutils, less, libegl1
 Replaces: base-files
-Filename: pool-beta/main/l/lcos-base/lcos-base_1.1.0-9_all.deb
-Size: 32828
-MD5sum: 1660dc8cce9b5e3d7aae06fd192f70db
-SHA1: 0af736fbe7ee598669adb99598b1b0fcddcb899e
-SHA256: 0dd95ac4dc6bca3c3d58b78bd8a1fbf789d309be43f10e87e5753ba4c41c5fb4
-SHA512: 0c243639dcc0ed6d5e27f76a13bbf43e537cbf9a810fae926659d970ed33b11c617a20a1f816dc952fe7b13530afa2a3cf5dc3974417dcaf18e65bf10d48cb18
+Filename: pool-beta/main/l/lcos-base/lcos-base_1.1.0-10_all.deb
+Size: 33020
+MD5sum: 317208cac2c4d03aa13338f26d95a06c
+SHA1: 77c1343bed360eb34a5ef477e08a58d6b0771e16
+SHA256: 42e5eb4903616c0e1667b8147f608133345ece4ee656c8b80b021887598ade84
+SHA512: eeaeec519a6a495441ec5045b52c1c8f410a334800b6b9daba329bfdf2f5522d879d739ee5081dbf9739c4df0ab2567fe8a30aa931a0eae561e40e4c9996ead7
 Homepage: https://lunduke.com
 Description: LCOS identity, GRUB drop-in, X/boot-order system config
  os-release / issue (LCOS 1.1 track), lcos-write-os-release,
@@ -427,22 +427,29 @@ Description: LCOS identity, GRUB drop-in, X/boot-order system config
  Chroot, ISO live-build, DPKG_ROOT, live USB, and UEFI are skipped.
  The refind/install_to_esp=false preseed is unchanged. Not for the
  1.0.x apt suite. Editor 2026-12-24.
+ 1.1.0-10: final 1.1 identity. The "Beta 1" wording is dropped:
+ os-release PRETTY_NAME "LCOS 1.1", VERSION "1.1", VERSION_ID 1.1;
+ issue and issue.net "LCOS 1.1". The identity files are generated
+ from lcos-live packaging/lcos-release.conf by
+ packaging/lcos-identity.sh. VERSION_CODENAME is unchanged (internal
+ apt/bootstrap identifier). Depends, pins and scripts unchanged from
+ 1.1.0-9. Not for the 1.0.x apt suite. Editor 2026-12-29.
 
 Package: lcos-bootmenu
 Architecture: amd64
-Version: 1.1.0-6
+Version: 1.1.0-7
 Priority: optional
 Section: admin
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 996
 Depends: lcos-base (>= 1.1.0-7), grub-common, grub-efi-amd64-bin, refind (>= 0.14.2), refind (<< 0.14.3), efibootmgr
 Recommends: grub-efi-ia32-bin
-Filename: pool-beta/main/l/lcos-bootmenu/lcos-bootmenu_1.1.0-6_amd64.deb
-Size: 291756
-MD5sum: 50591f7724e790a22e5a16b75c890833
-SHA1: 46097b52d8552f156f35696148c3ae1932fef1f9
-SHA256: 0f7ca09eea5dfeff4bd2c6add4409ae2af3e6d7106000e6ae818ab6c056924b7
-SHA512: 0381cb12efef0e7d6585da9d3b9550bf17c6ce24dff534adf1d81e8f226a6aabe630c40c162c7ce3a5a0e01858e86ce52382d92d8b9836e97198112906634985
+Filename: pool-beta/main/l/lcos-bootmenu/lcos-bootmenu_1.1.0-7_amd64.deb
+Size: 291996
+MD5sum: de3604de20a2de64fbb44fdebdec5321
+SHA1: 888801099b19d7533820ecb03828f6923cd0afd2
+SHA256: 03e2ef8cecc3479b0f2a9c4333f05e0a00f212fedfdc5540ae82c425c739fb5e
+SHA512: e49d3cdfb524327bd5c5e74bd09b4484c691f852fb2bb89c281123fc8d19c51eb53f277350f0cbb1ebb89329a36b61abfbae5a3ab156759359160692f20c9da7
 Homepage: https://lunduke.com
 Description: LCOS 1.1 boot menu (rEFInd picker, GRUB theme)
  Mac-style boot menu for LCOS 1.1. On a new UEFI install, Calamares runs
@@ -478,6 +485,10 @@ Description: LCOS 1.1 boot menu (rEFInd picker, GRUB theme)
  when that answer is empty (#212). The GRUB passphrase prompt loads
  /boot/grub/lcos.gkb when the prompt is in grub.cfg. An encrypted /boot
  asks in the GRUB image itself and still uses the US layout.
+ .
+ 1.1.0-7: installed GRUB theme text is "LCOS 1.1" (was
+ "LCOS 1.1 Beta 1"). README.Debian updated to match. Nothing else
+ changed. Not for the 1.0.x apt suite. Editor 2026-12-29.
 
 Package: lcos-branding
 Architecture: all
@@ -748,7 +759,7 @@ Description: LCOS XFCE desktop edition metapackage
 
 Package: lcos-settings
 Architecture: amd64
-Version: 1.1.0-17
+Version: 1.1.0-18
 Priority: optional
 Section: x11
 Maintainer: LCOS <lcos@lunduke.com>
@@ -756,12 +767,12 @@ Installed-Size: 8684
 Depends: libatkmm-1.6-1v5 (>= 2.28.4), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcairomm-1.0-1v5 (>= 1.14.5), libcrypt1 (>= 1:4.1.0), libcups2t64 (>= 1.7.0), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.36.0), libglibmm-2.4-1t64 (>= 2.66.8), libgtk-3-0t64 (>= 3.9.10), libgtkmm-3.0-1t64 (>= 3.24.10), libnm0 (>= 1.16.0), libpangocairo-1.0-0 (>= 1.14.0), libpangomm-1.4-1v5 (>= 2.46.4), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libsigc++-2.0-0v5 (>= 2.8.0), libstdc++6 (>= 13.1), libx11-6, libxfconf-0-3 (>= 4.6.0), libxi6 (>= 2:1.2.0), libxrandr2 (>= 2:1.2.99.3), xfconf, desktop-file-utils, gtk-update-icon-cache, adwaita-icon-theme-legacy, pkexec, passwd, adduser
 Recommends: lunduke-terminal (>= 1.1.0-4), network-manager, bluez, bluez-obexd, cups-client, xfce4-panel, xfce4-settings, pulseaudio | pipewire-pulse, lcos-updates, network-manager-openvpn, network-manager-wireguard
 Breaks: lunduke-terminal (<< 1.1.0-4)
-Filename: pool-beta/main/l/lcos-settings/lcos-settings_1.1.0-17_amd64.deb
-Size: 4348084
-MD5sum: 89994961e006d4cbc13714ba468eee34
-SHA1: e6372c8ddfbbb9772d6daef25fe9757621e9dfd6
-SHA256: 7ebf8b8acc24e2e6410f2097480057497db2bbb8d9ebbe55d5ca13e86f23758c
-SHA512: d78c3311c0f3f6d1d0ab5c2829a0c5164799e924cc00f6574f55e91930e3b4db9166c3ef8d97d71f8061087c4fc7f3fbdac5747846f847809a35973b12ae80b0
+Filename: pool-beta/main/l/lcos-settings/lcos-settings_1.1.0-18_amd64.deb
+Size: 4346640
+MD5sum: 6e60089b26c7c6501e87d82125c90fa2
+SHA1: 31e8fbd4c062ff5ee9f5fc7929e87b180138d22c
+SHA256: 27e0997ce451f9fa177feb3766954dfde03f00f30626effceef5f5aa62415c4d
+SHA512: f740920986689490f16261c91979495c20727191302832c0c816d851bc2714c1de5e06caf70bb925067c3e540f33769a49a9712d3a398dba9d72c6b17cf66ac0
 Homepage: https://lunduke.com
 Description: LCOS Command Center, unified settings for LCOS
  LCOS Command Center is a GTK 3 settings window for the Lunduke Computer
@@ -895,19 +906,19 @@ Description: Linux kernel, version 7.3.10-lunduke
 
 Package: lunduke-about
 Architecture: amd64
-Version: 1.1.0-3
+Version: 1.1.0-4
 Priority: optional
 Section: utils
 Maintainer: LCOS <lcos@lunduke.com>
-Installed-Size: 948
+Installed-Size: 952
 Depends: libatkmm-1.6-1v5 (>= 2.28.4), libc6 (>= 2.38), libcairomm-1.0-1v5 (>= 1.14.5), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.52.0), libglibmm-2.4-1t64 (>= 2.66.8), libgtk-3-0t64 (>= 3.0.0), libgtkmm-3.0-1t64 (>= 3.24.10), libpangomm-1.4-1v5 (>= 2.46.4), libsigc++-2.0-0v5 (>= 2.2.0), libstdc++6 (>= 13.1), libx11-6, desktop-file-utils, gtk-update-icon-cache
 Recommends: libxres1
-Filename: pool-beta/main/l/lunduke-about/lunduke-about_1.1.0-3_amd64.deb
-Size: 353532
-MD5sum: 7a022109939c01ee8250b1d583481b00
-SHA1: ebc46725c9b9ad82ae420670f3d9a354a7cee646
-SHA256: ef6958c7062cb8d919aa73dac5301d7f910664e773dbf7b71eeaff418e103f40
-SHA512: 289a1d32102cbbc59f19cdee421f59d5ce5f29485a432f2fa953e05a9eaf9ab3414c1ff0230a2b3db294635c39d563454c679c8954490af218c97b59edfbd45b
+Filename: pool-beta/main/l/lunduke-about/lunduke-about_1.1.0-4_amd64.deb
+Size: 354124
+MD5sum: bf40115696ac9abde1cc157960b0c084
+SHA1: 2debe2f503150851532b0f3b954099c502ffe1db
+SHA256: d48b7d56ad42b101ad413bbd3b3dc86fae26d41e7c058f4edd2781aab7b48e93
+SHA512: 968283ade51096dd79e9909e3664210b1f80cbea08613246a8bb8eab901ffc744a6a7738811c199112f8b9ee1e547540161f16755e4792861321ec85d3a0c052
 Homepage: https://lunduke.com
 Description: About This Computer for LCOS (Mac OS 9 style)
  Classic Mac OS 9–inspired About This Computer window for the Lunduke
@@ -1286,18 +1297,18 @@ Description: retro CRT-style terminal emulator
 
 Package: lunduke-video-editor
 Architecture: amd64
-Version: 1.1.0-6
+Version: 1.1.0-7
 Priority: optional
 Section: video
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 4452
 Depends: libatkmm-1.6-1v5 (>= 2.28.4), libavcodec61 (>= 7:7.1.6), libavdevice61 (>= 7:7.1.6), libavfilter10 (>= 7:7.1.6), libavformat61 (>= 7:7.1.6), libavutil59 (>= 7:7.1.6), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcairomm-1.0-1v5 (>= 1.14.5), libepoxy0 (>= 1.0), libgcc-s1 (>= 4.0), libglib2.0-0t64 (>= 2.58.0), libglibmm-2.4-1t64 (>= 2.66.8), libgtk-3-0t64 (>= 3.19.12), libgtkmm-3.0-1t64 (>= 3.24.10), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libpangomm-1.4-1v5 (>= 2.46.4), libsigc++-2.0-0v5 (>= 2.8.0), libstdc++6 (>= 12), libswresample5 (>= 7:7.1.6), libswscale8 (>= 7:7.1.6), librsvg2-common, desktop-file-utils, gtk-update-icon-cache, shared-mime-info
-Filename: pool-beta/main/l/lunduke-video-editor/lunduke-video-editor_1.1.0-6_amd64.deb
-Size: 1420600
-MD5sum: 7577f4b041b0cf8ba7af6308d0517a14
-SHA1: 5ee0306b15c7262784db1ffad69251073472325a
-SHA256: 8466318c015645a1492376b3367d079c0b6e82448bc3f2b84f3228a71566b0ff
-SHA512: 91d3767b1a766a243dd3f57e4cae8dae5d459a4b6cdeac561d0f26df4df8c96ec2289ed9242e96c9a35283df4206ba37f203bf8f15f7c0f2d70ec90adb354013
+Filename: pool-beta/main/l/lunduke-video-editor/lunduke-video-editor_1.1.0-7_amd64.deb
+Size: 1419612
+MD5sum: 8052663911edd0167e3cb26a96be1b15
+SHA1: 2c1ac222813e1c9b2f2c0fd4bdde89ed4270afa9
+SHA256: 3292c33376f6077760acae95e6b045a99fbe497eb3db2eaa44065d4db9a57b40
+SHA512: 3633baa075d375e34d71b4802184b75d4d7d6436344ab14aaa7be022552ed3d0c78774802741c4ad3b6288be0e6e71509318b3530b0535f786cff66ff26d61b8
 Homepage: https://lunduke.com
 Description: Lunduke Video Editor, a simple GTK 3 video editor for LCOS
  Lunduke Video Editor is a simple, fast non-linear video editor for the
