@@ -906,19 +906,19 @@ Description: Linux kernel, version 7.3.10-lunduke
 
 Package: lunduke-about
 Architecture: amd64
-Version: 1.1.0-4
+Version: 1.1.0-5
 Priority: optional
 Section: utils
 Maintainer: LCOS <lcos@lunduke.com>
 Installed-Size: 952
 Depends: libatkmm-1.6-1v5 (>= 2.28.4), libc6 (>= 2.38), libcairomm-1.0-1v5 (>= 1.14.5), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.52.0), libglibmm-2.4-1t64 (>= 2.66.8), libgtk-3-0t64 (>= 3.0.0), libgtkmm-3.0-1t64 (>= 3.24.10), libpangomm-1.4-1v5 (>= 2.46.4), libsigc++-2.0-0v5 (>= 2.2.0), libstdc++6 (>= 13.1), libx11-6, desktop-file-utils, gtk-update-icon-cache
 Recommends: libxres1
-Filename: pool-beta/main/l/lunduke-about/lunduke-about_1.1.0-4_amd64.deb
-Size: 354124
-MD5sum: bf40115696ac9abde1cc157960b0c084
-SHA1: 2debe2f503150851532b0f3b954099c502ffe1db
-SHA256: d48b7d56ad42b101ad413bbd3b3dc86fae26d41e7c058f4edd2781aab7b48e93
-SHA512: 968283ade51096dd79e9909e3664210b1f80cbea08613246a8bb8eab901ffc744a6a7738811c199112f8b9ee1e547540161f16755e4792861321ec85d3a0c052
+Filename: pool-beta/main/l/lunduke-about/lunduke-about_1.1.0-5_amd64.deb
+Size: 354180
+MD5sum: 8a68e3e824153228c92092fe7a8918de
+SHA1: aa9c1eacd4d8dae6ccbd0765bbc27d178ce5ec6a
+SHA256: 969f5eb1888e16a70dd6b32699fc33638f7e2b97ee28e21431321ddc5c456a1a
+SHA512: 8eae00af57989eac60c0c48d5885b7a55f4cb7e703fdbfe921fe84bfbb7d0ced239f1d7284f7a289414270cb3b174f4d76c8216f3cf75e1b38d3f67046f86a17
 Homepage: https://lunduke.com
 Description: About This Computer for LCOS (Mac OS 9 style)
  Classic Mac OS 9–inspired About This Computer window for the Lunduke
